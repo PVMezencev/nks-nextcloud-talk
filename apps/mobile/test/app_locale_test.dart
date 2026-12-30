@@ -15,6 +15,11 @@ void main() {
     (preferred: [Locale('de'), Locale('cs')], expected: 'cs'),
     (preferred: [Locale('en'), Locale('cs')], expected: 'en'),
     (preferred: [Locale('cs'), Locale('en')], expected: 'cs'),
+    (preferred: [Locale('ru', 'RU')], expected: 'ru'),
+    (preferred: [Locale('ru', 'US')], expected: 'ru'),
+    (preferred: [Locale('de'), Locale('ru')], expected: 'ru'),
+    (preferred: [Locale('ru'), Locale('cs')], expected: 'ru'),
+    (preferred: [Locale('en'), Locale('ru')], expected: 'en'),
     (preferred: [], expected: 'en'),
   ]) {
     testWidgets('${scenario.preferred} resolves to ${scenario.expected}', (
@@ -53,7 +58,7 @@ void main() {
         child: const NextcloudTalkApp(),
       ),
     );
-    for (final language in ['cs', 'de', 'en', 'cs']) {
+    for (final language in ['cs', 'de', 'en', 'ru', 'cs']) {
       tester.binding.platformDispatcher.localesTestValue = [Locale(language)];
       await tester.pump();
       final context = tester.element(find.byType(Navigator).first);

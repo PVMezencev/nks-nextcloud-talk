@@ -1,0 +1,2440 @@
+{
+  "@@locale": "ru",
+  "dateHeaderToday": "Сегодня",
+  "dateHeaderYesterday": "Вчера",
+  "appTitle": "OwnTalk",
+  "onboardingTitle": "Ваши диалоги, одно приложение",
+  "onboardingBody": "Подключите любой поддерживаемый сервер Nextcloud. Аккаунты, сохранённые данные и фоновые задачи строго разделены.",
+  "multiServerTitle": "Готово для нескольких серверов",
+  "multiServerBody": "Добавляйте личные и рабочие аккаунты без пересборки приложения и без обмена их данными.",
+  "secureTitle": "Учётные данные остаются на этом устройстве",
+  "secureBody": "Пароли приложений хранятся в ключе цепочке или хранилище системы, а не в базе диалогов.",
+  "addServerTitle": "Добавить сервер Nextcloud",
+  "reauthenticateAccountTitle": "Войти в этот аккаунт снова",
+  "serverAddressLabel": "Адрес сервера",
+  "serverAddressHint": "cloud.example.com",
+  "connect": "Продолжить",
+  "reauthenticateAccountAction": "Войти снова",
+  "checkingServer": "Проверка сервера…",
+  "openingLogin": "Открытие безопасного входа…",
+  "waitingForLogin": "Завершите вход в браузере",
+  "waitingForLoginBody": "Экран автоматически продолжится после того, как Nextcloud одобрит приложение.",
+  "cancel": "Отмена",
+  "incomingShareTitle": "Поделиться в диалоге",
+  "incomingShareAccount": "Аккаунт",
+  "incomingShareConversation": "Диалог",
+  "incomingShareNoFileTargets": "Ни один из аккаунтов не принимает вложения. В их серверах они отключены; текст по-прежнему можно поделиться.",
+  "incomingShareSearch": "Поиск диалогов",
+  "incomingShareNoMatches": "Ни один диалог не соответствует этому поиску.",
+  "incomingShareFile": "Поделение файлом",
+  "incomingShareText": "Поделение текстом",
+  "incomingShareSend": "Отправить",
+  "incomingShareNoTargets": "Нет доступных диалогов для отправки.",
+  "incomingShareSendFailed": "Не удалось поставить элемент в очередь. Проверьте аккаунт и попробуйте снова.",
+  "incomingShareCleanupFailed": "Элемент был отправлен, но его временную копию не удалось удалить.",
+  "retry": "Попробовать снова",
+  "invalidServer": "Введите корректный адрес Nextcloud по HTTPS.",
+  "serverUnavailable": "Сервер недоступен. Проверьте адрес и подключение.",
+  "serverMaintenance": "Сервер на данный момент в режиме обслуживания.",
+  "serverNotInstalled": "Nextcloud пока не установлен на этом сервере.",
+  "serverUpgrade": "Серверу нужно сначала завершить обновление базы данных.",
+  "invalidResponse": "Сервер вернул ответ, которым приложение безопасно пользоваться не может.",
+  "browserUnavailable": "Не удалось открыть страницу входа.",
+  "loginTimedOut": "Запрос входа истёк. Начните его заново.",
+  "talkUnavailable": "Nextcloud Talk недоступен для этого аккаунта.",
+  "reauthenticateAccountMismatch": "Войдите под тем же аккаунтом. Сохранённый аккаунт не был изменён.",
+  "localPersistenceFailed": "Аккаунт не удалось безопасно сохранить на этом устройстве.",
+  "pendingSignInCleanup": "Предыдущие входы и удалённые аккаунты всё ещё очищаются на этом устройстве. Попробуйте позже.",
+  "scanLoginCode": "Сканировать код входа",
+  "@scanLoginCode": {
+    "description": "Button that opens the camera to scan a Nextcloud login QR code"
+  },
+  "scanLoginCodeHint": "Наведите камеру на QR-код, который сервер показывает в «Настройки, Безопасность, Создать новый пароль приложения».",
+  "scanLoginCodeCameraDenied": "Доступ к камере отключён. Разрешите его в системных настройках, чтобы сканировать код входа.",
+  "scanLoginCodeCameraUnavailable": "На этом устройстве нет камеры, способной считывать код входа.",
+  "scanLoginCodeUnreadable": "Это не код входа Nextcloud.",
+  "scannedLoginRejected": "Отсканированный код входа нельзя использовать. Создайте новый на сервере.",
+  "unexpectedError": "Что-то пошло не так. Данные аккаунта не были изменены.",
+  "accounts": "Аккаунты",
+  "hideConversationList": "Скрыть список диалогов",
+  "@hideConversationList": {
+    "description": "Tooltip for folding the conversation list away on a wide window"
+  },
+  "showConversationList": "Показать список диалогов",
+  "@showConversationList": {
+    "description": "Tooltip for bringing the folded conversation list back"
+  },
+  "conversations": "Диалоги",
+  "addAccount": "Добавить аккаунт",
+  "switchAccount": "Переключить аккаунт",
+  "refresh": "Обновить",
+  "syncing": "Синхронизация…",
+  "cached": "Показаны сохранённые диалоги",
+  "noConversations": "Пока нет диалогов",
+  "noConversationsBody": "Когда диалог появится в этом аккаунте Nextcloud, он отобразится здесь.",
+  "selectConversation": "Выберите диалог",
+  "selectConversationBody": "Выберите диалог, чтобы увидеть его детали, привязанные к аккаунту.",
+  "conversationDetails": "Детали диалога",
+  "server": "Сервер",
+  "signedInAs": "Вы вошли как",
+  "unreadMessages": "{count, plural, =0{Нет непрочитанных сообщений} =1{1 непрочитанное сообщение} few{{count} непрочитанных сообщения} many{{count} непрочитанных сообщений} other{{count} непрочитанных сообщений}}",
+  "lastMessageUnavailable": "Новая активность",
+  "syncCredentialMissing": "В этом аккаунте нужно войти снова.",
+  "syncTalkUnavailable": "Talk больше недоступен на этом сервере.",
+  "syncUnsupported": "Этот сервер не предоставляет поддерживаемого API диалогов.",
+  "syncRateLimited": "Сервер попросил подождать. Синхронизация возобновится сама.",
+  "syncUnavailable": "Синхронизация диалогов временно недоступна.",
+  "syncUpgradeRequired": "Серверу нужно быть обновлённым, прежде чем диалоги могут синхронизироваться.",
+  "syncInvalidResponse": "Сохранённые диалоги сохранены, но последний ответ сервера был отклонён.",
+  "syncNetwork": "Нет сети. Сохранённые диалоги остаются доступны.",
+  "close": "Закрыть",
+  "chatEmpty": "Пока нет сообщений",
+  "chatEmptyBody": "Сообщения этого диалога появятся здесь.",
+  "messageHint": "Напишите сообщение",
+  "sendMessage": "Отправить сообщение",
+  "emojiAndGifs": "Эмодзи, GIF и стикеры",
+  "stickerMessageLabel": "Стикер",
+  "stickerUseInMessage": "Использовать в сообщении",
+  "stickerCutoutStep": "Вырезание",
+  "stickerRemoveBackground": "Удалить фон",
+  "stickerFindingSubject": "Поиск объекта…",
+  "stickerManualCutoutHint": "Нажмите на объект или используйте кисть, чтобы его вырезать.",
+  "stickerContinueToEffects": "Продолжить к эффектам",
+  "stickerAddOwn": "Добавить стикер",
+  "stickerImportFile": "Импортировать готовый стикер",
+  "stickerImportHint": "PNG, APNG, WebP или GIF",
+  "stickerImportError": "Выберите PNG, WebP или GIF не более 24 МБ.",
+  "stickerEditorTitle": "Создать стикер",
+  "stickerSelectObject": "Выберите объект",
+  "stickerAddMask": "Закрасить",
+  "stickerRemoveMask": "Стереть закраску",
+  "stickerMotionLive": "Живой",
+  "stickerMotionStill": "Статичное фото",
+  "stickerMotionUnavailable": "Анимация недоступна для этого фото. Фото всё равно можно использовать.",
+  "stickerPickerDragHint": "Нажмите, чтобы добавить в сообщение. Перетащите на пузырь, чтобы разместить стикер.",
+  "stickerMouseWheelHint": "При перетаскивании прокручивайте, чтобы изменить размер. Удерживая Shift и прокручивая — чтобы повернуть.",
+  "stickerSeparateReplyHint": "Этот сервер не может прикреплять стикеры к сообщениям.",
+  "stickerSendAsReply": "Отправить как отдельный ответ",
+  "stickerSyncFailed": "Не удалось синхронизировать стикеры",
+  "stickerEffectTitle": "Эффект",
+  "stickerEffectOriginal": "Оригинал",
+  "stickerEffectComic": "Комикс",
+  "stickerEffectPuffy": "Пузыристый",
+  "stickerEffectShiny": "Блестящий",
+  "stickerDetails": "Детали стикера",
+  "stickerHideOnDevice": "Скрыть на этом устройстве",
+  "stickerShowHidden": "Показать скрытые стикеры",
+  "stickerDetailsUnavailable": "Детали отправителя недоступны",
+  "stickerLayerGone": "Этот стикер был удалён из сообщения.",
+  "stickerRemoveFromMessage": "Удалить стикер из сообщения",
+  "stickerMyPack": "Мои стикеры",
+  "stickerComposePreview": "Выбранный стикер",
+  "stickerCaptionUnsupported": "Ваш текст останется в поле ввода. Этот сервер отправляет стикеры без подписи.",
+  "stickerOutline": "Белый контур",
+  "stickerCaption": "Подпись",
+  "stickerSelectHint": "Нажмите на объект или нарисуйте рамку вокруг него. Используйте кисти, чтобы скорректировать выделение.",
+  "stickerImageError": "Это изображение не удалось открыть.",
+  "stickerUseSelection": "Использовать стикер",
+  "stickerUndo": "Отменить",
+  "stickerEditorPreview": "Предпросмотр стикера",
+  "stickerRemoveFailed": "Не удалось удалить стикер из сообщения.",
+  "stickerDragOnlyHint": "Перетащите стикер на сообщение.",
+  "stickerRemovePlacement": "Удалить из сообщения",
+  "stickerTab": "Стикеры",
+  "stickerCreateFromGallery": "Создать из фото",
+  "stickerMakeVariant": "Сделать копию для правки",
+  "stickerRemoveConfirm": "Удалить этот стикер из вашей коллекции?",
+  "stickerLibraryEmpty": "Ваши стикеры появятся здесь.",
+  "stickerLibraryFailed": "Не удалось открыть стикеры.",
+  "stickerLibraryFull": "Ваша коллекция стикеров заполнена. Удалите стикер, чтобы освободить место.",
+  "stickerItemLabel": "Стикер {number}",
+  "stickerSave": "Сохранить в мои стикеры",
+  "stickerSaved": "Сохранено в ваши стикеры",
+  "stickerPlace": "Разместить стикер",
+  "stickerPlaceConfirm": "Разместить на сообщении",
+  "stickerSize": "Размер",
+  "stickerAngle": "Поворот",
+  "stickerPlaceHint": "Перетаскивайте для перемещения. Щипок двумя пальцами или вращение круглой ручки задают поворот и размер.",
+  "stickerPlacementFailed": "Не удалось разместить стикер.",
+  "stickerSendFailed": "Не удалось отправить стикер",
+  "stickerShowAgain": "Показать стикеры снова",
+  "stickerEditPlacement": "Изменить размещение стикера",
+  "stickerReveal": "Прочитать сообщение под стикером",
+  "@stickerItemLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "gifTab": "GIF",
+  "clipboardImageOfferTitle": "Вставить изображение из буфера обмена",
+  "clipboardImageLabel": "Изображение из буфера обмена",
+  "clipboardAddToMessage": "Добавить в сообщение",
+  "clipboardImageOfferAttach": "Добавить изображение в сообщение",
+  "clipboardImageOfferDismiss": "Отклонить изображение из буфера обмена",
+  "clipboardImageOfferSend": "Отправить изображение",
+  "pastedTextAttachFailed": "Длинный текст не удалось прикрепить как файл.",
+  "formatMenuTooltip": "Форматирование текста",
+  "formatBold": "Полужирный",
+  "formatItalic": "Курсив",
+  "formatStrikethrough": "Зачёркивание",
+  "formatInlineCode": "Инлайн-код",
+  "formatCodeBlock": "Блок кода",
+  "emojiPickerTitle": "Эмодзи",
+  "emojiPickerCloseTooltip": "Закрыть панель эмодзи",
+  "emojiManageFavorites": "Управлять избранным",
+  "emojiFinishManagingFavorites": "Завершить управление избранным",
+  "emojiFavoriteModeHint": "Нажмите на эмодзи, чтобы добавить или убрать из избранного",
+  "emojiAddFavoriteLabel": "Добавить в избранное",
+  "emojiRemoveFavoriteLabel": "Убрать из избранного",
+  "emojiSearchHint": "Поиск эмодзи",
+  "emojiNoResults": "Эмодзи не найдено",
+  "emojiNoRecents": "Нет недавно использованных эмодзи",
+  "emojiNoFavorites": "Нет избранных эмодзи",
+  "emojiComposerCategories": "Категории эмодзи",
+  "emojiComposerDone": "Готово",
+  "emojiComposerFavoriteError": "Не удалось сохранить избранное.",
+  "emojiComposerSearchFavorites": "Поиск в избранном",
+  "emojiCategoryFavorites": "Избранное",
+  "emojiCategoryRecent": "Недавние",
+  "emojiCategorySmileys": "Смайлы",
+  "emojiCategoryPeople": "Люди",
+  "emojiCategoryAnimals": "Животные",
+  "emojiCategoryFood": "Еда",
+  "emojiCategoryActivities": "Активности",
+  "emojiCategoryTravel": "Путешествия",
+  "emojiCategoryObjects": "Предметы",
+  "emojiCategorySymbols": "Символы",
+  "emojiCategoryFlags": "Флаги",
+  "mentionSuggestionsEmpty": "Нет совпадений",
+  "mentionSuggestionsError": "Не удалось загрузить подсказки",
+  "giphyChecking": "Проверка доступности GIF…",
+  "giphyRetry": "Попробовать интеграцию GIF снова",
+  "giphyUnavailable": "GIF недоступны на этом сервере.",
+  "giphySearchHint": "Поиск GIF",
+  "giphyNoResults": "GIF не найдено",
+  "giphyLoadMore": "Загрузить ещё",
+  "giphyPoweredBy": "Powered by GIPHY",
+  "messageTooLong": "Сообщение слишком длинное.",
+  "loadOlderMessages": "Загрузить более старые сообщения",
+  "loadingOlderMessages": "Загрузка старых сообщений…",
+  "jumpToNewestMessages": "Перейти к новым сообщениям",
+  "silentSendOff": "Отправить без уведомления",
+  "silentSendOn": "Отправка без уведомления",
+  "chatHistoryGapNotice": "Здесь не хватает некоторых сообщений",
+  "readOnlyConversation": "Этот диалог доступен только для чтения.",
+  "noChatPermissionConversation": "У вас нет разрешения публиковать в этом диалоге.",
+  "lobbyConversation": "Диалог ещё не начался. Публиковать можно, когда модератор его откроет.",
+  "deletedMessage": "Сообщение удалено",
+  "outboxQueued": "Ожидание отправки",
+  "outboxSending": "Отправка…",
+  "outboxRetryable": "Ожидание подключения",
+  "inboxMessages": "Сообщения",
+  "composerTools": "Инструменты сообщения",
+  "inboxAll": "Все",
+  "inboxNoActiveCalls": "Нет активных звонков",
+  "inboxThreadRooms": "Выберите диалог, чтобы увидеть его темы",
+  "replyInThread": "Ответить в теме",
+  "outboxAwaitingConfirmation": "Ожидание подтверждения",
+  "outboxConfirmationMissing": "Подтверждение не получено",
+  "outboxSkip": "Пропустить сообщение",
+  "outboxSkipDescription": "Это сообщение исчезнет из очереди, чтобы последующие могли отправиться. Если сервер подтвердит его позже, оно появится в диалоге.",
+  "outboxSkipFailed": "Не удалось пропустить сообщение.",
+  "outboxFailed": "Сообщение не удалось отправить",
+  "messageSent": "Отправлено",
+  "messageRead": "Прочитано",
+  "retrySend": "Повторить отправку",
+  "resendMessage": "Отправить снова",
+  "duplicateRiskTitle": "Отправить это сообщение снова?",
+  "duplicateRiskBody": "Первая попытка могла достичь сервера. Повторная отправка может создать дубликат сообщения.",
+  "confirmResend": "Отправить снова",
+  "chatUnsupported": "Этот сервер не предоставляет поддерживаемого API чата.",
+  "chatUnavailable": "Чат временно недоступен. Сохранённые сообщения остаются видимыми.",
+  "chatInvalidResponse": "Сохранённые сообщения сохранены, но последний ответ чата был отклонён.",
+  "thread": "Тема",
+  "threadReplies": "{count, plural, =1{1 ответ} few{{count} ответа} other{{count} ответов}}",
+  "threadNoReplies": "Пока нет ответов",
+  "openThread": "Открыть тему",
+  "threadManagementTitle": "Темы",
+  "threadManagementOpenTooltip": "Управление темами",
+  "threadManagementRecentTab": "Недавние",
+  "threadManagementSubscribedTab": "Подписанные",
+  "threadManagementRecentEmpty": "Нет недавних тем",
+  "threadManagementRecentEmptyBody": "Ответ на сообщение не создаёт тему. Она появляется здесь, только когда вы начнёте её из сообщения.",
+  "threadManagementSubscribedEmpty": "Нет подписанных тем",
+  "threadManagementSubscribedEmptyBody": "Темы, на которые вы подписаны в этом аккаунте, появляются здесь — включая темы из других диалогов.",
+  "threadManagementConversationMissing": "Этот диалог пока недоступен на этом устройстве.",
+  "threadManagementDetailTitle": "Детали темы",
+  "threadManagementRenameDialogTitle": "Переименовать тему",
+  "threadManagementRenameAction": "Переименовать тему",
+  "threadManagementNameLabel": "Название темы",
+  "threadManagementNameRequired": "Введите название темы.",
+  "threadManagementActionsNeedConnection": "Подключитесь к серверу, чтобы проверить, какие действия доступны для темы.",
+  "threadManagementUnsupported": "Этот сервер не поддерживает управление темами.",
+  "threadManagementPermissionDenied": "У вас нет разрешения изменять эту тему.",
+  "threadManagementNotFound": "Тема больше недоступна на сервере.",
+  "threadManagementAmbiguous": "Сервер мог применить изменение. Обновите тему перед повторной попыткой.",
+  "threadManagementOpenUnavailable": "Не удалось открыть тему из валидного ответа сервера.",
+  "edited": "изменено",
+  "attachment": "Вложение",
+  "attachmentPreviewAction": "Предпросмотр",
+  "attachmentOpenAction": "Открыть",
+  "attachmentSaveAction": "Сохранить",
+  "attachmentShareAction": "Поделиться",
+  "previewAttachment": "Предпросмотр вложения",
+  "openAttachment": "Открыть вложение",
+  "openLocation": "Открыть локацию: {name}",
+  "@openLocation": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "shareLocation": "Локация",
+  "sharedLocationDefaultName": "Поделённая локация",
+  "locationConfirmTitle": "Поделиться текущей локацией?",
+  "locationCoordinates": "{latitude}, {longitude}",
+  "@locationCoordinates": {
+    "placeholders": {
+      "latitude": {
+        "type": "String"
+      },
+      "longitude": {
+        "type": "String"
+      }
+    }
+  },
+  "locationPermissionDenied": "Доступ к локации был отклонён.",
+  "locationPermissionDeniedForever": "Доступ к локации отключён в системных настройках.",
+  "openAppSettings": "Открыть настройки",
+  "openAppSettingsFailed": "Не удалось открыть системные настройки.",
+  "locationServicesDisabled": "Включите службы локации и попробуйте снова.",
+  "locationUnavailable": "Не удалось определить текущую локацию.",
+  "locationShareFailed": "Не удалось поделиться локацией.",
+  "locationShareAmbiguous": "Сервер мог получить локацию. Проверьте чат перед повторной попыткой.",
+  "locationShared": "Локация поделена.",
+  "locationPickerMenuAction": "Локация на карте",
+  "locationPickerTitle": "Выберите локацию",
+  "locationPickerUse": "Использовать эту локацию",
+  "locationPickerName": "Название",
+  "locationPickerLatitude": "Широта",
+  "locationPickerLongitude": "Долгота",
+  "locationPickerCoordinatesInvalid": "Введите широту от -90 до 90 и долготу от -180 до 180.",
+  "locationPickerCoordinatesZero": "0, 0 — это точка в океане, а не место. Сначала выберите, где вы имеете в виду.",
+  "locationPickerCurrent": "Использовать текущую локацию",
+  "locationPickerZoomIn": "Приблизить",
+  "locationPickerZoomOut": "Отдалить",
+  "locationPickerLoadMap": "Загрузить фон OpenStreetMap (отправляет показанные координаты)",
+  "locationSearchHint": "Поиск места",
+  "locationSearchSubmit": "Поиск",
+  "locationSearchUnavailable": "Поиск мест недоступен. Введите координаты вместо этого.",
+  "locationSearchNoResults": "Ни одно место не соответствует этому названию.",
+  "locationSearchTooFast": "Подождите секунду перед повторным поиском.",
+  "outOfOffice": "{user} вне офиса и, возможно, не ответит.",
+  "@outOfOffice": {
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "absencePeriod": "Срок отсутствия: {startDate} – {endDate}",
+  "@absencePeriod": {
+    "placeholders": {
+      "startDate": {
+        "type": "String"
+      },
+      "endDate": {
+        "type": "String"
+      }
+    }
+  },
+  "absenceReplacement": "Замена: {name}",
+  "@absenceReplacement": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "upcomingEventDefaultTitle": "Предстоящее событие",
+  "dismissUpcomingEvent": "Скрыть предстоящее событие",
+  "contactAttachment": "Контакт",
+  "openContact": "Открыть контакт: {name}",
+  "@openContact": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "imageAttachment": "Изображение",
+  "openImage": "Открыть изображение",
+  "loadingImage": "Загрузка изображения…",
+  "imageLoadFailed": "Не удалось загрузить изображение.",
+  "imagePreviewUnavailable": "Предпросмотра нет. Нажмите, чтобы открыть файл.",
+  "@imagePreviewUnavailable": {
+    "description": "Shown in place of a picture when the server has no preview and the original is too large to show inline."
+  },
+  "zoomOut": "Отдалить",
+  "resetZoom": "Сбросить масштаб",
+  "zoomIn": "Приблизить",
+  "attachImage": "Прикрепить изображение",
+  "preparingImage": "Подготовка вложения…",
+  "imageUploadQueued": "Ожидание загрузки",
+  "attachmentReadyToSend": "Готово к отправке вместе с сообщением",
+  "attachmentBatchTitle": "{count, plural, =1{{count} вложение} few{{count} вложения} other{{count} вложений}}",
+  "@attachmentBatchTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "attachmentBatchProgress": "Отправлено {sent} из {total}",
+  "@attachmentBatchProgress": {
+    "placeholders": {
+      "sent": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "attachmentBatchSending": "Отправка вложений…",
+  "attachmentBatchDetails": "Детали вложений",
+  "settingsUpdateCheckNow": "Проверить сейчас",
+  "previousAttachments": "Предыдущие вложения",
+  "nextAttachments": "Следующие вложения",
+  "dropAttachmentsHere": "Перетащите файлы для добавления вложений",
+  "preparingAttachments": "Подготовка вложений ({count})…",
+  "@preparingAttachments": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "attachmentActionFailed": "Вложение изменилось во время выполнения действия. Попробуйте снова.",
+  "remove": "Удалить",
+  "uploadingImage": "Загрузка… {percent}%",
+  "@uploadingImage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmingAttachment": "Подтверждение вложения…",
+  "cancellingUpload": "Отмена загрузки…",
+  "imageSent": "Вложение отправлено",
+  "imageUploadFailed": "Не удалось отправить вложение.",
+  "imageUploadFailedQuota": "Не удалось отправить вложение: превышена квота хранилища.",
+  "imageUploadFailedTooLarge": "Не удалось отправить вложение: сервер отказывается принимать загрузки такого размера.",
+  "imageUploadFailedPermission": "Не удалось отправить вложение: у вас нет разрешения загружать файлы сюда.",
+  "uploadCancelled": "Загрузка отменена",
+  "participantAvatarGuest": "Гость",
+  "participantAvatarBot": "Бот",
+  "participantAvatarBridge": "Участник моста",
+  "participantAvatarSystem": "Система",
+  "participantAvatarUnknown": "Участник",
+  "cancelReply": "Отменить ответ",
+  "replyingTo": "Ответ на {name}",
+  "mediaCapabilityChecking": "Проверка поддержки вложений…",
+  "mediaCapabilityUnavailable": "Вложения временно недоступны.",
+  "retryMediaCapabilities": "Попробовать вложения снова",
+  "recordVoiceMessage": "Записать голосовое сообщение",
+  "stopVoiceRecording": "Остановить запись",
+  "playVoiceMessage": "Воспроизвести голосовое сообщение",
+  "stopVoiceMessage": "Остановить голосовое сообщение",
+  "playVoicePreview": "Воспроизвести предпросмотр голосового сообщения",
+  "cancelVoiceMessage": "Отменить голосовое сообщение",
+  "sendVoiceMessage": "Отправить голосовое сообщение",
+  "voiceMessageQueued": "Голосовое сообщение ждёт отправки",
+  "voiceUnsupported": "Голосовые сообщения не поддерживаются в этом диалоге.",
+  "voicePermissionDenied": "Доступ к микрофону был отклонён.",
+  "voicePermissionPermanentlyDenied": "Разрешите доступ к микрофону в системных настройках.",
+  "voicePermissionRequestFailed": "Не удалось проверить доступ к микрофону.",
+  "voiceRecordingFailed": "Не удалось записать голосовое сообщение.",
+  "voiceInvalidRecording": "Запись пустая или неподдерживаемая.",
+  "voicePlaybackFailed": "Не удалось воспроизвести предпросмотр записи.",
+  "voiceMessagePlaybackFailed": "Не удалось воспроизвести голосовое сообщение.",
+  "voicePlaybackPosition": "{position} из {duration}",
+  "voiceSendFailed": "Не удалось поставить голосовое сообщение в очередь.",
+  "voiceCleanupFailed": "Не удалось безопасно удалить запись.",
+  "transcribeVoiceMessage": "Транскрибировать",
+  "cancelVoiceTranscription": "Отменить транскрипцию",
+  "voiceTranscriptionRunning": "Транскрибирование голосового сообщения…",
+  "copyVoiceTranscript": "Копировать транскрипцию",
+  "voiceTranscriptCopied": "Транскрипция скопирована в буфер обмена",
+  "voiceTranscriptionDenied": "Доступ к распознаванию речи был отклонён.",
+  "voiceTranscriptionRestricted": "Распознавание речи ограничено на этом устройстве.",
+  "voiceTranscriptionUnavailable": "Распознавание речи на устройстве недоступно.",
+  "voiceTranscriptionInvalidFile": "Это голосовое сообщение нельзя транскрибировать.",
+  "voiceTranscriptionFailed": "Не удалось транскрибировать голосовое сообщение.",
+  "presenceOnline": "Онлайн",
+  "presenceAway": "Отошёл",
+  "presenceBusy": "Занят",
+  "presenceDoNotDisturb": "Не беспокоить",
+  "roomDetailsOpenTooltip": "Детали диалога",
+  "roomDetailsTitle": "Детали диалога",
+  "roomDetailsDescriptionLabel": "Описание",
+  "roomDetailsTypeLabel": "Тип",
+  "roomDetailsTypeOneToOne": "Диалог один-на-один",
+  "roomDetailsTypeGroup": "Групповой диалог",
+  "roomDetailsTypePublic": "Публичный канал",
+  "roomDetailsTypeChangelog": "Журнал изменений",
+  "roomDetailsTypeFormerOneToOne": "Ранее диалог один-на-один",
+  "roomDetailsTypeNoteToSelf": "Заметка самому себе",
+  "roomDetailsTypeUnknown": "Неизвестно",
+  "roomDetailsReadOnlyLabel": "Только чтение",
+  "roomDetailsReadOnlyYes": "Да",
+  "roomDetailsReadOnlyNo": "Нет",
+  "roomDetailsNotificationLabel": "Уведомления",
+  "roomDetailsNotificationDefault": "По умолчанию",
+  "roomDetailsNotificationAlways": "Все сообщения",
+  "roomDetailsNotificationMention": "Только упоминания",
+  "roomDetailsNotificationNever": "Выкл",
+  "roomDetailsNotificationUnknown": "Неизвестно",
+  "roomDetailsCallNotificationsLabel": "Уведомления о звонках",
+  "roomDetailsCallNotificationsSubtitle": "Уведомлять меня, когда начинается звонок",
+  "roomDetailsMessageExpirationLabel": "Срок действия сообщений",
+  "roomDetailsMessageExpirationDialogTitle": "Установить срок действия сообщений",
+  "roomDetailsMessageExpirationHint": "Поделённые файлы больше не будут поделяться в этом диалоге, но файлы владельца не будут удалены.",
+  "roomDetailsMessageExpirationOff": "Выкл",
+  "roomDetailsMessageExpirationOneHour": "1 час",
+  "roomDetailsMessageExpirationEightHours": "8 часов",
+  "roomDetailsMessageExpirationOneDay": "1 день",
+  "roomDetailsMessageExpirationOneWeek": "1 неделя",
+  "roomDetailsMessageExpirationFourWeeks": "4 недели",
+  "roomDetailsMessageExpirationCustom": "Свой ({seconds} секунд)",
+  "@roomDetailsMessageExpirationCustom": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDetailsMessageExpirationRejected": "Сервер отклонил это время действия.",
+  "roomDetailsParticipantsHeader": "Участники",
+  "roomDetailsAddParticipant": "Добавить",
+  "roomDetailsAddParticipantTitle": "Добавить в диалог",
+  "roomDetailsAddParticipantSearch": "Поиск людей и групп",
+  "roomDetailsAddParticipantEmpty": "Никого не найдено",
+  "roomDetailsAddParticipantAdded": "{name} добавлен",
+  "@roomDetailsAddParticipantAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDetailsParticipantsCount": "{count, plural, =1{1 участник} few{{count} участника} other{{count} участников}}",
+  "@roomDetailsParticipantsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDetailsParticipantsEmpty": "Участники не найдены.",
+  "roomDetailsLoadError": "Не удалось загрузить участников.",
+  "roomDetailsRoleOwner": "Владелец",
+  "roomDetailsRoleModerator": "Модератор",
+  "roomDetailsRoleUser": "Пользователь",
+  "roomDetailsRoleGuest": "Гость",
+  "roomDetailsRoleGuestModerator": "Модератор-гость",
+  "roomDetailsRoleUnknown": "Неизвестная роль",
+  "roomDetailsActionsHeader": "Настройки диалога",
+  "roomDetailsRenameAction": "Переименовать диалог",
+  "roomDetailsRenameDialogTitle": "Переименовать диалог",
+  "roomDetailsRenameFieldLabel": "Название",
+  "roomDetailsDescriptionEditAction": "Изменить описание",
+  "roomDetailsDescriptionDialogTitle": "Изменить описание",
+  "roomDetailsDescriptionFieldLabel": "Описание",
+  "roomDetailsSave": "Сохранить",
+  "roomDetailsNotificationDialogTitle": "Уровень уведомлений",
+  "roomDetailsFavoriteLabel": "Избранный диалог",
+  "roomDetailsImportantLabel": "Важный диалог",
+  "roomDetailsImportantSubtitle": "Уведомлять меня, даже когда включён режим «Не беспокоить»",
+  "roomDetailsSensitiveLabel": "Конфиденциальный диалог",
+  "roomDetailsSensitiveSubtitle": "Скрывать последнее сообщение и предпросмотр уведомлений",
+  "roomDetailsSensitiveClassifiedSubtitle": "Требуется для классифицированных диалогов",
+  "roomDetailsSensitiveRejected": "Этот диалог должен скрывать предпросмотры сообщений.",
+  "roomDetailsLeaveAction": "Выйти из диалога",
+  "roomDetailsLeaveDialogTitle": "Выйти из диалога?",
+  "roomDetailsLeaveDialogMessage": "Вы перестанете получать новые сообщения из этого диалога, пока кто-нибудь не пригласит вас обратно.",
+  "roomDetailsLeaveDialogConfirm": "Выйти",
+  "roomDetailsActionErrorGeneric": "Не удалось сохранить изменение. Попробуйте снова.",
+  "roomDetailsActionErrorReauth": "Войдите снова, чтобы сделать это изменение.",
+  "roomDetailsActionErrorForbidden": "У вас нет разрешения на это.",
+  "roomDetailsActionErrorRoomMissing": "Этот диалог больше не существует.",
+  "roomDetailsLeaveRejected": "Вы не можете выйти, пока другой модератор не назначен.",
+  "roomDetailsBotsTitle": "Боты",
+  "roomDetailsBotsEmpty": "Нет доступных ботов для этого диалога.",
+  "roomDetailsBotEnabled": "Включён",
+  "roomDetailsBotDisabled": "Выключен",
+  "roomDetailsBotEnable": "Включить бота",
+  "roomDetailsBotDisable": "Выключить бота",
+  "roomDetailsBotUpdating": "Обновление бота…",
+  "roomDetailsBotsLoadFailed": "Не удалось загрузить ботов.",
+  "settingsTitle": "Настройки",
+  "settingsAccountsSection": "Аккаунты",
+  "settingsAccountSelected": "Активен",
+  "settingsAccountsLoadFailed": "Не удалось загрузить аккаунты.",
+  "settingsAddAccount": "Добавить аккаунт",
+  "settingsProfileSection": "Профиль",
+  "settingsOpenProfile": "Профиль и статус",
+  "settingsOpenProfileSubtitle": "Посмотрите свой профиль и управляйте своей доступностью",
+  "settingsRepliesSection": "Ответы",
+  "settingsCallsSection": "Звонки",
+  "settingsCallRelayOnly": "Всегда использовать relay-сервер",
+  "settingsCallRelayOnlyDescription": "Передавать звонки через relay-сервер, настроенный вашим администратором Nextcloud, вместо прямой связи. Медленнее, но работает через сеть, которая блокирует прямые подключения. Применяется к следующему звонку.",
+  "settingsReplyLayoutInline": "В диалоге",
+  "settingsReplyLayoutInlineDescription": "Ответ остаётся в диалоге под цитатой сообщения, на которое он отвечает.",
+  "settingsReplyLayoutThread": "В теме",
+  "settingsReplyLayoutThreadDescription": "Ответы уходят из диалога и открываются в отдельной теме.",
+  "settingsThemeSection": "Внешний вид",
+  "settingsSecuritySection": "Безопасность",
+  "settingsAppLock": "Блокировка приложения",
+  "settingsAppLockSubtitle": "Требовать аутентификацию устройства перед показом ваших диалогов.",
+  "settingsAppLockChangeFailed": "Не удалось изменить настройку блокировки приложения.",
+  "appLockAuthenticationReason": "Разблокируйте диалоги OwnTalk",
+  "appLockAuthenticationCancelled": "Аутентификация устройства была отменена.",
+  "appLockLockedTitle": "OwnTalk заблокирован",
+  "appLockLockedMessage": "Аутентифицируйтесь в устройстве, чтобы продолжить.",
+  "appLockLoadFailed": "Не удалось безопасно прочитать настройку блокировки приложения. Попробуйте снова, чтобы продолжить.",
+  "appLockUnlock": "Разблокировать",
+  "settingsThemeSystem": "Как в системе",
+  "settingsThemeLight": "Светлая",
+  "settingsThemeDark": "Тёмная",
+  "settingsDesktopSection": "Компьютер",
+  "settingsDesktopAutostart": "Открывать OwnTalk при входе",
+  "settingsDesktopAutostartChecking": "Проверка системной настройки автозапуска…",
+  "settingsDesktopAutostartOnSubtitle": "OwnTalk открывается автоматически после входа.",
+  "settingsDesktopAutostartOffSubtitle": "OwnTalk остаётся закрытым, пока вы его не откроете.",
+  "settingsDesktopAutostartFailed": "Не удалось изменить настройку автозапуска.",
+  "settingsUpdatesSection": "Обновления",
+  "settingsUpdateCheck": "Искать более новые сборки",
+  "settingsUpdateMark": "Готовится более новая сборка",
+  "@settingsUpdateMark": {
+    "description": "Spoken for the mark on the way into settings when a newer build is published."
+  },
+  "settingsUpdateCheckSubtitle": "Новые версии проверяются автоматически. Приложение предлагает обновления напрямую; один клик загружает, проверяет и устанавливает обновление, затем перезапускает OwnTalk.",
+  "settingsUpdateCheckCurrentBuild": "Эта сборка — {build}",
+  "settingsUpdateCheckChecking": "Запрос к GitHub…",
+  "settingsUpdateCheckUpToDate": "Более свежей версии нет.",
+  "settingsUpdateCheckAvailable": "Сборка {build} доступна: {name}",
+  "settingsUpdateCheckFailed": "Не удалось связаться с GitHub. Попробуйте позже.",
+  "settingsUpdateOfferTitle": "{name} доступно",
+  "@settingsUpdateOfferTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsUpdateCheckOpen": "Примечания к выпуску",
+  "settingsUpdateManualDownload": "Скачать вручную",
+  "settingsUpdateCheckOpenFailed": "Не удалось открыть страницу выпуска.",
+  "settingsUpdateCheckDownloadInstall": "Установить обновление",
+  "settingsUpdateCheckDownloadConfirmTitle": "Загрузить новую сборку?",
+  "settingsUpdateCheckDownloadConfirmBody": "Это скачает новую сборку с GitHub во временную папку и проверит её по контрольной сумме, опубликованной GitHub. Пока ничего не устанавливается.",
+  "settingsUpdateCheckDownloadConfirmAction": "Скачать",
+  "settingsUpdateCheckDownloadDismiss": "Не сейчас",
+  "settingsUpdateCheckDownloadingProgress": "Загрузка… {percent}%",
+  "settingsUpdateCheckDownloadingUnknown": "Загрузка…",
+  "settingsUpdateCheckDownloadCancel": "Отменить загрузку",
+  "settingsUpdateCheckDownloadCancelled": "Загрузка отменена.",
+  "settingsUpdateCheckDownloadFailed": "Не удалось загрузить новую сборку. Попробуйте позже.",
+  "settingsUpdateCheckVerificationFailed": "Загруженный файл не совпал с контрольной суммой, опубликованной GitHub, поэтому он был отклонён и удалён.",
+  "settingsUpdateCheckInstallNow": "Установить сейчас",
+  "settingsUpdateCheckInstallConfirmTitle": "Установить сейчас?",
+  "settingsUpdateCheckInstallConfirmBody": "Установщик перезапустит OwnTalk. Ваши диалоги и аккаунты сохранятся.",
+  "settingsUpdateCheckInstallConfirmAction": "Установить",
+  "settingsUpdateCheckInstallDismiss": "Не сейчас",
+  "settingsUpdateCheckInstallStarted": "Установка. OwnTalk закроется и откроется снова.",
+  "settingsUpdateCheckInstallStartFailed": "Не удалось установить новую сборку.",
+  "settingsPushSection": "Push-уведомления",
+  "settingsNotificationPermission": "Системное разрешение на уведомления",
+  "settingsNotificationPermissionGranted": "Разрешено",
+  "settingsNotificationPermissionDenied": "Отклонено",
+  "settingsNotificationPermissionNotDetermined": "Ещё не запрошено",
+  "settingsNotificationPermissionChecking": "Проверка…",
+  "settingsNotificationPermissionRequest": "Разрешить",
+  "settingsNotificationPermissionFailed": "Не удалось запросить разрешение на уведомления.",
+  "settingsPushTransportProxy": "Наш собственный прокси",
+  "settingsPushTransportProxySubtitle": "Уведомления идут тем же путём, что и на iOS, через собственный сервис уведомлений этого приложения.",
+  "settingsPushTransportWebPush": "Web Push (запасной)",
+  "settingsPushTransportWebPushSubtitle": "Переходит через публичный шлюз UnifiedPush. Используйте это, если прокси даёт сбои.",
+  "homeWelcome": "С возвращением",
+  "homeUnreadLabel": "Непрочитанные",
+  "homeConversationsLabel": "Диалоги",
+  "homeRecentConversations": "Недавние",
+  "settingsPushTransportSwitchFailed": "Не удалось переключить. Предыдущая регистрация всё ещё действует.",
+  "settingsPushNotConfigured": "В этой сборке нет настройки push-шлюза, поэтому нативный путь отключён, и используется Web Push. Пересоберите с шлюзом для нативного пути.",
+  "settingsDiagnosticsSection": "Диагностика",
+  "settingsOpenDiagnostics": "Локальная диагностика",
+  "settingsOpenDiagnosticsSubtitle": "Локальное состояние активного аккаунта",
+  "diagnosticsTitle": "Локальная диагностика",
+  "diagnosticsRefresh": "Прочитать снова",
+  "diagnosticsLoading": "Чтение того, что хранится на этом устройстве…",
+  "@diagnosticsLoading": {
+    "description": "Shown while the diagnostics screen reads local state."
+  },
+  "diagnosticsLoadFailed": "Не удалось прочитать локальное состояние.",
+  "diagnosticsAppSection": "Приложение",
+  "diagnosticsLicenses": "Лицензии открытого кода",
+  "diagnosticsLicensesSubtitle": "Лицензии библиотек, из которых собрано это приложение",
+  "diagnosticsLicensesLegalese": "OwnTalk — это свободное программное обеспечение под GNU GPL-3.0-or-later. Оно включает встроенного дистрибутора UnifiedPush FCM (LGPL-2.1) как часть этой GPL-работы на условиях LGPL раздела 3. Полный исходный код этой сборки доступен каждому получателю по запросу у того, кто передал его вам.",
+  "diagnosticsAppVersion": "Версия",
+  "diagnosticsAppBuild": "Сборка",
+  "diagnosticsPlatform": "Платформа",
+  "diagnosticsDatabaseSection": "База данных",
+  "diagnosticsSchemaVersion": "Сохранённая версия схемы",
+  "diagnosticsExpectedSchemaVersion": "Ожидаемая версия схемы",
+  "diagnosticsMigrationState": "Состояние миграции",
+  "diagnosticsMigrationUpToDate": "Актуально",
+  "diagnosticsMigrationUpgradeRequired": "Требуется обновление",
+  "diagnosticsMigrationNewerThanApp": "Новее этого приложения",
+  "diagnosticsForeignKeyViolations": "Нарушения внешних ключей",
+  "diagnosticsConversationRows": "Сохранённые диалоги",
+  "diagnosticsMessageRows": "Сохранённые сообщения",
+  "diagnosticsThreadRows": "Сохранённые темы",
+  "diagnosticsTextOutboxRows": "Текстовые записи в очереди",
+  "diagnosticsAttachmentOutboxRows": "Записи очереди вложений",
+  "diagnosticsOutboxSection": "Очередь",
+  "diagnosticsOutboxTextTitle": "Текстовые сообщения",
+  "diagnosticsOutboxAttachmentsTitle": "Вложения",
+  "diagnosticsStalledAttachmentsSection": "Недозагруженные вложения",
+  "diagnosticsStalledAttachmentsNone": "Нет незавершённого вложения",
+  "diagnosticsStalledAttachmentKindVoice": "Голосовое сообщение",
+  "diagnosticsStalledAttachmentKindFile": "Файл",
+  "diagnosticsStalledAttachmentAttempts": "Попытки",
+  "diagnosticsStalledAttachmentAge": "Возраст",
+  "diagnosticsStalledAttachmentCancel": "Отменить загрузку",
+  "diagnosticsStalledAttachmentCancelTitle": "Отменить эту загрузку?",
+  "diagnosticsStalledAttachmentCancelBody": "Вложение не будет отправлено, и его локальная копия будет удалена. Это невозможно отменить.",
+  "diagnosticsStalledAttachmentCancelConfirm": "Отменить загрузку",
+  "diagnosticsStalledAttachmentCancelDismiss": "Оставить",
+  "diagnosticsStalledAttachmentCancelFailed": "Не удалось отменить загрузку.",
+  "diagnosticsStalledAttachmentLocked": "Уже передано серверу, отменить нельзя",
+  "diagnosticsOutboxPending": "Ожидание",
+  "diagnosticsOutboxFailed": "Ошибка",
+  "diagnosticsOutboxLastError": "Последняя ошибка",
+  "diagnosticsSyncSection": "Синхронизация",
+  "diagnosticsSyncLastSuccess": "Последняя успешная синхронизация",
+  "diagnosticsSyncLastError": "Последняя ошибка",
+  "diagnosticsPushSection": "Push-уведомления",
+  "diagnosticsPushTransport": "Путь уведомлений",
+  "diagnosticsPushTransportProxy": "Прокси",
+  "diagnosticsPushTransportWebPush": "Web Push",
+  "diagnosticsPushRetryPhase": "Повторяет попытку",
+  "diagnosticsPushErrorClass": "Последняя ошибка",
+  "diagnosticsPushProviderToken": "Токен устройства",
+  "diagnosticsPushProviderTokenPresent": "Получен",
+  "diagnosticsPushProviderTokenAbsent": "Не получен",
+  "diagnosticsPushRegistrationRevision": "Ревизия регистрации",
+  "diagnosticsPushEffectPending": "Выполняется шаг",
+  "diagnosticsPushEffectRunning": "Да",
+  "diagnosticsPushProxyNotRunning": "Прокси выбран, но на этой сборке ни одна регистрация не выполняется",
+  "diagnosticsPushPhase": "Фаза",
+  "diagnosticsPushGeneration": "Генерация",
+  "diagnosticsPushNextGeneration": "Следующая генерация",
+  "diagnosticsPushPendingEvents": "В очереди событий",
+  "diagnosticsPushLastReceived": "Последний приём транспорта",
+  "diagnosticsPushLastDecrypted": "Последняя расшифровка аккаунта",
+  "diagnosticsPushDisplayResult": "Результат уведомления аккаунта",
+  "diagnosticsPushTransportError": "Ошибка доставки транспорта",
+  "diagnosticsPushAccountError": "Ошибка доставки аккаунта",
+  "diagnosticsPushValueAt": "{value} в {time}",
+  "@diagnosticsPushValueAt": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "diagnosticsPushPlatformUnsupported": "Недоступно на этой платформе.",
+  "diagnosticsPushReadFailed": "Не удалось прочитать ({code}).",
+  "@diagnosticsPushReadFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "diagnosticsCapabilitiesSection": "Возможности Talk",
+  "diagnosticsTalkFeatureCount": "Сообщаемые функции",
+  "diagnosticsValueNone": "Ничего",
+  "diagnosticsValueNever": "Никогда",
+  "diagnosticsValueYes": "Да",
+  "diagnosticsValueNo": "Нет",
+  "profileTitle": "Профиль и статус",
+  "profileUserIdLabel": "ID пользователя",
+  "profileEmailLabel": "Электронная почта",
+  "profileServerLabel": "Сервер",
+  "profileStatusSection": "Доступность",
+  "profileStatusUnavailable": "Этот сервер не объявляет совместимую поддержку статуса пользователя.",
+  "profileStatusOnline": "Онлайн",
+  "profileStatusAway": "Отошёл",
+  "profileStatusBusy": "Занят",
+  "profileStatusDoNotDisturb": "Не беспокоить",
+  "profileStatusInvisible": "Невидим",
+  "profileStatusOffline": "Оффлайн",
+  "profileStatusIconLabel": "Эмодзи статуса",
+  "profileStatusIconHelp": "Используйте одно эмодзи, поддерживаемое вашим сервером.",
+  "profileStatusMessageLabel": "Сообщение о статусе",
+  "textAttachmentTruncated": "Показано только начало. Откройте файл, чтобы прочитать остальное.",
+  "messagePinUntilTitle": "Закрепить до",
+  "messagePinUntilForever": "Пока кто-нибудь не открепит",
+  "messagePinUntilHour": "На час",
+  "messagePinUntilTomorrow": "До завтра утра",
+  "messagePinUntilWeek": "На неделю",
+  "messagePinExpiryInThePast": "Этот момент уже прошёл.",
+  "pinConversationToLauncher": "Закрепить на главном экране",
+  "@pinConversationToLauncher": {
+    "description": "Asks the launcher to keep a shortcut to this conversation."
+  },
+  "pinConversationRequested": "Запрошено закрепление на главном экране.",
+  "pinConversationRefused": "Главный экран не принял ярлык.",
+  "profileAbsenceTitle": "Отсутствие",
+  "profileAbsenceNone": "Отсутствие не установлено.",
+  "profileAbsenceRange": "{first} – {last}",
+  "@profileAbsenceRange": {
+    "description": "Both days of an absence, inclusive.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "profileAbsenceReplacement": "Замена: {name}",
+  "@profileAbsenceReplacement": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "profileAbsenceSet": "Установить отсутствие",
+  "profileAbsenceEdit": "Изменить отсутствие",
+  "profileAbsenceClear": "Очистить отсутствие",
+  "profileAbsenceDays": "Дни",
+  "profileAbsenceStatusLabel": "Короткий статус",
+  "profileAbsenceMessageLabel": "Сообщение",
+  "profileAbsenceReplacementLabel": "Коллега на замену (имя аккаунта)",
+  "profileAbsenceInvalidRange": "Последний день не может быть раньше первого.",
+  "profileStatusSave": "Сохранить статус",
+  "profileStatusClear": "Очистить сообщение",
+  "profileStatusExpiryLabel": "Очистить статус",
+  "profileStatusExpiryNever": "Никогда",
+  "profileStatusExpiryHalfHour": "Через 30 минут",
+  "profileStatusExpiryHour": "Через час",
+  "profileStatusExpiryFourHours": "Через 4 часа",
+  "profileStatusExpiryToday": "Сегодня",
+  "profileStatusExpiryWeek": "На этой неделе",
+  "profileStatusSaved": "Статус обновлён.",
+  "profileErrorAccountMissing": "Этот аккаунт больше недоступен.",
+  "profileErrorReauth": "Войдите снова, чтобы открыть или изменить свой профиль.",
+  "profileErrorForbidden": "Сервер не разрешил это действие с профилем.",
+  "profileErrorRateLimited": "Слишком много запросов. Попробуйте снова скоро.",
+  "profileErrorUnavailable": "Сервис профиля временно недоступен.",
+  "profileErrorNetwork": "Не удалось связаться с сервером.",
+  "profileErrorInvalidInput": "Используйте не более 80 символов сообщения и одно эмодзи статуса.",
+  "profileErrorInvalidResponse": "Сервер прислал неожиданный ответ профиля.",
+  "conversationActionsTitle": "Действия с диалогом",
+  "conversationActionMarkUnread": "Отметить как непрочитанный",
+  "conversationActionArchive": "Архивировать диалог",
+  "conversationActionUnarchive": "Убрать из архива",
+  "conversationFiltersLabel": "Фильтры диалогов",
+  "conversationFilterUnread": "Непрочитанные",
+  "conversationFilterMentions": "Упоминания",
+  "conversationFilterArchived": "Архивные",
+  "conversationFilterNoResults": "Нет подходящих диалогов",
+  "conversationFilterNoResultsBody": "Измените или очистите фильтр, чтобы показать больше диалогов.",
+  "conversationArchivedSectionShow": "{count, plural, =1{Архив (1)} few{Архив ({count})} many{Архив ({count})} other{Архив ({count})}}",
+  "@conversationArchivedSectionShow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "conversationArchivedSectionHide": "К диалогам",
+  "conversationActionErrorGeneric": "Не удалось выполнить действие. Попробуйте снова.",
+  "conversationActionErrorReauth": "Войдите снова, чтобы сделать это изменение.",
+  "messageActionReply": "Ответить",
+  "messageActionCopy": "Копировать текст",
+  "messageActionEdit": "Изменить",
+  "messageActionDelete": "Удалить",
+  "messageActionReact": "Реакция",
+  "copySelection": "Копировать выделение",
+  "@copySelection": {
+    "description": "Right-click menu command that copies the text selected with the mouse in a conversation."
+  },
+  "openLink": "Открыть ссылку",
+  "@openLink": {
+    "description": "Right-click menu command over a link in a message."
+  },
+  "copyLink": "Копировать ссылку",
+  "@copyLink": {
+    "description": "Right-click menu command that copies the address of a link in a message."
+  },
+  "openAttachmentFile": "Открыть файл",
+  "@openAttachmentFile": {
+    "description": "Right-click menu command over a picture that opens the attached file in the system app."
+  },
+  "messageCopied": "Скопировано в буфер обмена",
+  "editMessageTitle": "Изменить сообщение",
+  "editMessageSave": "Сохранить",
+  "deleteMessageConfirmTitle": "Удалить это сообщение?",
+  "deleteMessageConfirmBody": "Это невозможно отменить.",
+  "reactionPickerMore": "Больше эмодзи…",
+  "messageActionUnsupported": "Это действие здесь недоступно.",
+  "messageActionMessageMissing": "Это сообщение больше недоступно.",
+  "searchMessagesTooltip": "Поиск сообщений",
+  "searchMessagesClear": "Очистить поиск",
+  "searchMessagesTitle": "Поиск сообщений",
+  "searchMessagesInConversation": "Поиск в {conversation}",
+  "@searchMessagesInConversation": {
+    "placeholders": {
+      "conversation": {
+        "type": "String"
+      }
+    }
+  },
+  "searchInConversation": "Поиск в диалоге",
+  "searchMessagesHint": "Поиск сообщений",
+  "searchMessagesPrompt": "Введите для поиска сообщений",
+  "searchMessagesNoResults": "Сообщений не найдено",
+  "searchMessagesError": "Поиск не удался. Попробуйте снова.",
+  "newConversationTitle": "Новый диалог",
+  "newConversationSearchLabel": "Поиск людей и групп",
+  "newConversationIdle": "Введите имя, чтобы найти кого-нибудь для чата.",
+  "newConversationEmpty": "Люди или группы не найдены.",
+  "newConversationNameDialogTitle": "Назовите этот групповой диалог",
+  "newConversationPublicNameDialogTitle": "Назовите этот публичный диалог",
+  "newConversationNameLabel": "Название диалога",
+  "newConversationCreate": "Создать",
+  "newConversationCreateGroupAction": "Создать групповой диалог",
+  "newConversationCreatePublicAction": "Создать публичный диалог",
+  "newConversationPresetLabel": "Шаблон диалога",
+  "roomDetailsPublicPasswordTitle": "Разрешить гостей",
+  "roomDetailsPublicPasswordRequired": "Задайте пароль, прежде чем разрешать гостей. Это требует сервер.",
+  "roomDetailsPublicPasswordOptional": "Необязательно. Оставьте пустым, чтобы разрешить гостей без пароля.",
+  "roomDetailsPublicPasswordRetained": "Предыдущий пароль всё ещё сохранён. Оставьте пустым, чтобы сохранить его, или введите новый.",
+  "roomDetailsPublicChangeUncertain": "Сервер не подтвердил это изменение. Обновите настройки диалога перед повторной попыткой.",
+  "newConversationPresetDefault": "Настройки сервера",
+  "newConversationSettingsSummary": "Настройки диалога",
+  "newConversationForcedSetting": "{setting} (задано сервером)",
+  "@newConversationForcedSetting": {
+    "placeholders": {
+      "setting": {
+        "type": "String"
+      }
+    }
+  },
+  "newConversationTypeLabel": "Тип диалога",
+  "newConversationTypeGroup": "Приватная группа",
+  "newConversationTypePublic": "Публичный диалог",
+  "newConversationPasswordOptional": "Пароль (необязательно)",
+  "newConversationPasswordRequired": "Пароль (обязательно)",
+  "newConversationPasswordMissing": "Введите пароль для этого публичного диалога.",
+  "newConversationPartialInvitations": "Диалог создан, но {count} приглашений не удалось.",
+  "@newConversationPartialInvitations": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "newConversationCreationUncertain": "Сервер не подтвердил создание диалога. Проверьте список диалогов перед повторной попыткой.",
+  "newConversationPolicyChanged": "Настройки сервера изменились. Просмотрите обновлённые настройки перед созданием диалога.",
+  "newConversationPermissionsLabel": "Разрешения участников",
+  "newConversationMentionPermissionsLabel": "Кто может упоминать всех",
+  "newConversationRecordingConsentLabel": "Согласие на запись",
+  "newConversationRecordingConsentOptional": "Не требуется",
+  "newConversationRecordingConsentRequired": "Требуется",
+  "newConversationModeratorsOnly": "Только модераторы",
+  "newConversationPermissionStartCalls": "Начинать звонки",
+  "newConversationPermissionJoinCalls": "Присоединяться к звонкам",
+  "newConversationPermissionIgnoreLobby": "Обходить лобби",
+  "newConversationPermissionAudio": "Микрофон",
+  "newConversationPermissionVideo": "Камера",
+  "newConversationPermissionScreen": "Демонстрация экрана",
+  "newConversationPermissionChat": "Отправлять сообщения",
+  "newConversationPermissionReact": "Реагировать на сообщения",
+  "newConversationPermissionsNone": "Нет разрешений участников",
+  "newConversationDiscoveryLabel": "Поиск диалога",
+  "newConversationDiscoveryParticipants": "Только участники",
+  "newConversationDiscoveryUsers": "Пользователи сервера",
+  "newConversationDiscoveryEveryone": "Все",
+  "newConversationErrorAccountMissing": "Этот аккаунт больше недоступен.",
+  "newConversationErrorCredentialMissing": "Войдите снова, чтобы искать людей и группы.",
+  "newConversationErrorInvalidSearchTerm": "Введите поисковый термин.",
+  "newConversationErrorRoomNameRequired": "Диалогу нужно название.",
+  "newConversationErrorReauthenticationRequired": "Войдите снова, чтобы продолжить.",
+  "newConversationErrorOcsFailure": "Сервер отклонил запрос.",
+  "newConversationErrorRateLimited": "Слишком много запросов. Попробуйте снова скоро.",
+  "newConversationErrorServiceUnavailable": "Сервер временно недоступен.",
+  "newConversationErrorInvalidResponse": "Сервер отправил неожиданный ответ.",
+  "newConversationErrorNetwork": "Не удалось связаться с сервером.",
+  "roomDetailsParticipantActionsTooltip": "Действия участника",
+  "roomDetailsPromoteModerator": "Сделать модератором",
+  "roomDetailsDemoteModerator": "Снять права модератора",
+  "roomDetailsRemoveParticipant": "Убрать из диалога",
+  "roomDetailsRemoveDialogTitle": "Убрать участника?",
+  "roomDetailsRemoveDialogMessage": "{name} потеряет доступ к этому диалогу, пока кто-нибудь не пригласит его обратно.",
+  "@roomDetailsRemoveDialogMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDetailsRemoveDialogConfirm": "Убрать",
+  "roomDetailsParticipantActionRejected": "Сервер отклонил это изменение для этого участника.",
+  "roomDetailsDefaultPermissionsAction": "Разрешения участников по умолчанию",
+  "roomDetailsDefaultPermissionsHint": "Выберите, что участники могут делать, если у них нет индивидуальной настройки.",
+  "roomDetailsMentionPermissionsAction": "Кто может упоминать всех",
+  "roomDetailsMentionEveryone": "Все участники",
+  "roomDetailsMentionModerators": "Только модераторы",
+  "roomDetailsEditPermissions": "Изменить разрешения",
+  "roomDetailsParticipantPermissionsTitle": "Разрешения для {name}",
+  "@roomDetailsParticipantPermissionsTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDetailsPermissionInherit": "Использовать настройки диалога по умолчанию",
+  "roomDetailsPermissionCustom": "Использовать индивидуальные разрешения",
+  "roomDetailsPermissionManaged": "Управляется сервером",
+  "roomDetailsPermissionCallsDisabled": "Звонки отключены сервером. Сохранённые разрешения на звонки сохраняются.",
+  "roomDetailsPermissionResetTitle": "Сбросить индивидуальные разрешения?",
+  "roomDetailsPermissionResetMessage": "Сохранение настроек диалога по умолчанию удаляет индивидуальные разрешения всех участников.",
+  "roomDetailsPermissionResetConfirm": "Сохранить и сбросить",
+  "roomDetailsPermissionMembershipTitle": "Сделать этого человека обычным участником?",
+  "roomDetailsPermissionMembershipMessage": "Сохранение превращает самозарегистрировавшегося участника в обычного члена. Закрытие доступа для гостей его не удалит.",
+  "roomDetailsPermissionMembershipConfirm": "Сохранить и оставить членом",
+  "roomDetailsPermissionChangeRejected": "Сервер отклонил это изменение разрешений.",
+  "roomDetailsPermissionPolicyChanged": "Настройки разрешений изменились, пока этот редактор был открыт. Просмотрите их снова.",
+  "callBannerTitle": "Звонок идёт",
+  "callBannerRunningFor": "Идёт {duration}",
+  "@callBannerRunningFor": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "callBannerJoin": "Присоединиться к звонку",
+  "callStartAudio": "Начать звонок",
+  "callStartVideo": "Начать звонок с видео",
+  "callBannerLeave": "Выйти из звонка",
+  "callBannerMute": "Выключить микрофон",
+  "callBannerUnmute": "Включить микрофон",
+  "callBannerSpeakerOn": "Переключить на динамик",
+  "callBannerSpeakerOff": "Переключить на наушник",
+  "callBannerAudioRoute": "Выход аудио",
+  "callAudioRouteSpeaker": "Динамик",
+  "callAudioRouteEarpiece": "Наушник",
+  "callAudioRouteBluetooth": "Bluetooth",
+  "callAudioRouteWiredHeadset": "Проводные наушники",
+  "callBannerRaiseHand": "Поднять руку",
+  "callBannerLowerHand": "Опустить руку",
+  "callBannerReact": "Отправить реакцию",
+  "callBannerOpenCallView": "Открыть вид звонка",
+  "callScreenTitle": "Звонок ({count})",
+  "callScreenEnded": "Звонок окончен.",
+  "callScreenExpand": "Расширить видео {name}",
+  "@callScreenExpand": {
+    "description": "Tooltip of the button that opens one call tile full size.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callScreenCollapse": "Выйти на весь экран",
+  "@callScreenCollapse": {
+    "description": "Tooltip of the button that returns an expanded call tile to the grid."
+  },
+  "@callScreenTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "callBannerCameraOn": "Включить камеру",
+  "callBannerCameraOff": "Выключить камеру",
+  "callBannerCameraDenied": "Доступ к камере не предоставлен. Звонок продолжается без видео.",
+  "callBannerCameraUnavailable": "Не удалось запустить камеру. Звонок продолжается без видео.",
+  "callRingAbsentTitle": "Не в звонке",
+  "callRingAction": "Позвонить",
+  "callRingSent": "{name} позвонили",
+  "callRingNoCall": "Звонок завершён.",
+  "callRingFailed": "Не удалось позвонить {name}.",
+  "@callRingSent": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@callRingFailed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callParticipantsTitle": "В звонке ({count})",
+  "@callParticipantsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "callParticipantsYou": "Вы",
+  "callScreenSharedBy": "{name} поделяется экраном",
+  "callBannerShareScreen": "Поделиться экраном",
+  "callBannerStopSharing": "Остановить демонстрацию экрана",
+  "callAttendanceExportAction": "Экспортировать посещаемость",
+  "callAttendanceExportHint": "Всего, кого сервер записал в этом звонке, включая уже ушедших.",
+  "callAttendanceExportSaved": "Посещаемость сохранена",
+  "callAttendanceExportNoCall": "В этом диалоге нет активного звонка.",
+  "callAttendanceExportForbidden": "Только модератор может экспортировать посещаемость.",
+  "callAttendanceExportFailed": "Не удалось экспортировать посещаемость.",
+  "callBannerStartRecording": "Начать запись",
+  "callBannerStopRecording": "Остановить запись",
+  "@callScreenSharedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callParticipantConnected": "Аудио подключено",
+  "callParticipantConnecting": "Подключение…",
+  "callParticipantMuted": "Отключён",
+  "callParticipantHandRaised": "Рука поднята",
+  "callParticipantNotResponding": "Не отвечает",
+  "callBannerJoining": "Присоединяемся к звонку…",
+  "callBannerTransportReady": "Звонок идёт через {transport}.",
+  "@callBannerTransportReady": {
+    "placeholders": {
+      "transport": {
+        "type": "String"
+      }
+    }
+  },
+  "callBannerAudioNegotiating": "Подключение аудио…",
+  "callBannerAudioConnected": "Аудио подключено",
+  "callBannerAudioWaiting": "Ожидание других участников…",
+  "callBannerMicrophoneDenied": "Микрофон отклонён. Разрешите его в системных настройках и присоединитесь снова.",
+  "callBannerMicrophoneUnavailable": "Не удалось открыть микрофон.",
+  "callBannerAudioFailed": "Не удалось установить аудио звонка.",
+  "callBannerAudioSignalingLost": "Связь с сервером звонка оборвалась, поэтому аудио остановилось.",
+  "callBannerMcuUnsupported": "Этот сервер передаёт звонки через центральный медиа-сервер, к которому это приложение подключиться ещё не умеет.",
+  "callBannerJoinFailed": "Присоединение к звонку не удалось.",
+  "callBannerEncryptionUnsupported": "Это приложение ещё не поддерживает сквозное шифрование звонков.",
+  "callBannerSignalingUnavailable": "Сервер не открыл звонок в этом диалоге, поэтому присоединиться нельзя.",
+  "callBannerTransportChecking": "Проверка маршрута звонка…",
+  "callBannerTransportUnavailable": "Звонок сейчас присоединиться нельзя. Попробуйте через мгновение.",
+  "callBannerTransportReauth": "Войдите снова, чтобы присоединиться к звонку.",
+  "callBannerTransportRoomUnavailable": "Этот диалог больше недоступен на сервере.",
+  "callTransportInternal": "этот Nextcloud",
+  "callTransportExternalHpb": "отдельный сервер звонков",
+  "messageActionNoteToSelf": "Отправить в «Заметки самому себе»",
+  "messageActionForward": "Переслать",
+  "messageActionPrivateReply": "Приватный ответ",
+  "privateReplyTitle": "Приватный ответ",
+  "privateReplyHint": "Напишите ответ",
+  "privateReplyExplanation": "Ответ пойдёт в ваш приватный диалог с автором, а не сюда.",
+  "privateReplySend": "Отправить",
+  "privateReplySent": "Ответ отправлен в ваш приватный диалог с {author}",
+  "@privateReplySent": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      }
+    }
+  },
+  "privateReplyFailed": "Не удалось отправить приватный ответ.",
+  "privateReplyUnsupported": "Сервер не поддерживает приватные ответы.",
+  "forwardMessageTitle": "Переслать в диалог",
+  "forwardNoConversations": "Нет доступных диалогов.",
+  "messageForwarded": "Сообщение переслано в {conversation}",
+  "@messageForwarded": {
+    "placeholders": {
+      "conversation": {
+        "type": "String"
+      }
+    }
+  },
+  "messageForwardFailed": "Не удалось переслать сообщение.",
+  "cancelSend": "Отменить отправку",
+  "outboxCancelAmbiguous": "Это сообщение уже могло достичь сервера, поэтому его отменить уже нельзя.",
+  "draftMemoryOnly": "Это сообщение не удалось сохранить на этом устройстве. Попробуйте снова перед закрытием приложения.",
+  "roomDetailsDeleteAction": "Удалить диалог",
+  "roomDetailsDeleteDialogTitle": "Удалить диалог?",
+  "roomDetailsDeleteDialogMessage": "Диалог и все его сообщения удаляются из всех аккаунтов. Это невозможно отменить.",
+  "roomDetailsDeleteDialogConfirm": "Удалить",
+  "roomDetailsDeleteRejected": "Этот диалог нельзя удалить. Вы можете лишь выйти из диалога один-на-один.",
+  "saveImage": "Сохранить изображение",
+  "shareImage": "Поделиться изображением",
+  "copyImage": "Копировать изображение",
+  "imageCopying": "Копирование изображения…",
+  "imageCopied": "Изображение скопировано в буфер обмена.",
+  "imageCopyFailed": "Не удалось скопировать изображение в буфер обмена.",
+  "imageSavedToGallery": "Изображение сохранено в галерею.",
+  "imageSavePermissionDenied": "Для сохранения нужно разрешение на галерею. Предоставьте его в системных настройках и попробуйте снова.",
+  "imageSaveOutOfSpace": "Недостаточно свободного места для сохранения изображения.",
+  "imageSaveFailed": "Не удалось сохранить изображение.",
+  "imageShareFailed": "Не удалось поделиться изображением.",
+  "saveAttachment": "Сохранить вложение",
+  "shareAttachment": "Поделиться вложением",
+  "attachmentSaved": "Вложение сохранено.",
+  "attachmentSaveFailed": "Не удалось сохранить вложение.",
+  "attachmentShareFailed": "Не удалось поделиться вложением.",
+  "attachmentSaveCancelled": "Сохранение отменено.",
+  "attachmentDownloading": "Загрузка вложения…",
+  "attachmentDownloadingPercent": "Загрузка вложения… {percent}%",
+  "attachmentDownloadFailed": "Не удалось загрузить вложение.",
+  "attachmentReauthenticationRequired": "Войдите снова, чтобы загрузить это вложение.",
+  "attachmentTooLarge": "Это вложение слишком велико для экспорта.",
+  "attachmentInvalid": "Это вложение больше недействительно.",
+  "attachmentPermissionDenied": "Выбранное место не позволяет сохранить этот файл.",
+  "attachmentStorageFailed": "Не удалось записать вложение в выбранное место.",
+  "jumpToOriginalMessage": "Показать исходное сообщение",
+  "jumpToMessageNotFound": "Это сообщение больше недоступно в этом диалоге.",
+  "jumpToMessageConversationMissing": "Этот диалог недоступен на этом устройстве.",
+  "searchMessagesErrorAccountMissing": "Этот аккаунт больше недоступен.",
+  "searchMessagesErrorCredentialMissing": "Войдите снова, чтобы искать сообщения.",
+  "searchMessagesErrorReauthentication": "Ваша сессия истекла. Войдите снова.",
+  "searchMessagesErrorProviderMissing": "Этот сервер не предоставляет поиск сообщений.",
+  "searchMessagesErrorTransient": "Сервер занят. Попробуйте через мгновение.",
+  "searchMessagesErrorServer": "Сервер отклонил поиск.",
+  "searchMessagesErrorInvalidResponse": "Сервер отправил ответ на поиск, который это приложение прочитать не может.",
+  "searchMessagesErrorNetwork": "Не удалось связаться с сервером.",
+  "addAttachment": "Добавить вложение",
+  "attachFromGallery": "Выбрать фото",
+  "attachFromCamera": "Сделать фото",
+  "attachFromFile": "Выбрать файл",
+  "attachmentCameraDenied": "Для фото нужно разрешение на камеру. Предоставьте его в системных настройках и попробуйте снова.",
+  "attachmentCameraUnavailable": "На этом устройстве нет камеры.",
+  "attachmentGalleryDenied": "Для выбора фото нужно разрешение на галерею. Предоставьте его в системных настройках и попробуйте снова.",
+  "attachmentGalleryUnavailable": "Галерея фото недоступна на этом устройстве.",
+  "attachmentTypeUnsupported": "Этот тип файла нельзя прикрепить сюда.",
+  "pauseVoiceRecording": "Пауза записи",
+  "resumeVoiceRecording": "Продолжить запись",
+  "voiceRecordingLevel": "Уровень записи",
+  "voicePauseFailed": "Не удалось поставить запись на паузу.",
+  "pauseVoiceMessage": "Поставить голосовое сообщение на паузу",
+  "voiceMessagePosition": "Позиция воспроизведения",
+  "voiceMessageProgress": "{position} из {duration}",
+  "@voiceMessageProgress": {
+    "placeholders": {
+      "position": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsRemoveAccount": "Удалить аккаунт",
+  "settingsRemoveAccountDialogTitle": "Удалить этот аккаунт?",
+  "settingsRemoveAccountDialogMessage": "{loginName} на {serverUrl} будет удалён с этого устройства. Его диалоги, сообщения, черновики, очереди загрузок, кэшированные изображения и голосовые сообщения и сохранённый пароль будут удалены, а пароль приложения будет отозван на сервере.",
+  "settingsRemoveAccountDialogConfirm": "Удалить",
+  "settingsRemoveAccountDone": "Аккаунт удалён.",
+  "settingsRemoveAccountDoneNotRevoked": "Аккаунт удалён с этого устройства, но сервер не подтвердил отзыв пароля приложения. Приложение продолжит попытки, пока сервер недоступен; вы также можете отозвать его самостоятельно в настройках сервера, раздел Безопасность.",
+  "roomDetailsGuestsLabel": "Гости",
+  "@roomDetailsGuestsLabel": {
+    "description": "Switch that turns a group conversation into a public one anyone with the link can join."
+  },
+  "roomDetailsGuestsAllowed": "Ссылка позволяет присоединиться любому",
+  "@roomDetailsGuestsAllowed": {
+    "description": "Subtitle of the guest switch while the conversation is public."
+  },
+  "roomDetailsGuestsBlocked": "Только приглашенные",
+  "@roomDetailsGuestsBlocked": {
+    "description": "Subtitle of the guest switch while the conversation is private."
+  },
+  "roomDetailsGuestsCloseDialogTitle": "Перестать разрешать гостей?",
+  "@roomDetailsGuestsCloseDialogTitle": {
+    "description": "Title of the dialog confirming that a public conversation becomes private."
+  },
+  "roomDetailsGuestsCloseDialogMessage": "Ссылка перестанет работать, и любой гость, присоединившийся через неё, потеряет доступ. Приглашенных участников это не затронет.",
+  "@roomDetailsGuestsCloseDialogMessage": {
+    "description": "Body of the dialog confirming that a public conversation becomes private."
+  },
+  "roomDetailsGuestsCloseDialogConfirm": "Сделать приватным",
+  "@roomDetailsGuestsCloseDialogConfirm": {
+    "description": "Confirm button that turns a public conversation private."
+  },
+  "roomDetailsInviteLinkAction": "Поделиться ссылкой для гостей",
+  "@roomDetailsInviteLinkAction": {
+    "description": "Action that opens the system share sheet with the conversation's guest link."
+  },
+  "roomDetailsInviteLinkSubtitle": "Ссылка позволяет присоединиться любому как гостю",
+  "@roomDetailsInviteLinkSubtitle": {
+    "description": "Subtitle explaining what the shared guest link grants."
+  },
+  "roomDetailsInviteLinkShareSubject": "Присоединиться к диалогу",
+  "@roomDetailsInviteLinkShareSubject": {
+    "description": "Subject line offered to the system share sheet for a guest link."
+  },
+  "roomDetailsPasswordLabel": "Пароль",
+  "@roomDetailsPasswordLabel": {
+    "description": "Label of the conversation password action."
+  },
+  "roomDetailsPasswordSet": "Гостям нужен пароль",
+  "@roomDetailsPasswordSet": {
+    "description": "Subtitle shown while the public conversation is password protected."
+  },
+  "roomDetailsPasswordUnset": "Без пароля",
+  "@roomDetailsPasswordUnset": {
+    "description": "Subtitle shown while the public conversation has no password."
+  },
+  "roomDetailsPasswordDialogTitle": "Пароль для гостей",
+  "@roomDetailsPasswordDialogTitle": {
+    "description": "Title of the dialog that sets the conversation password."
+  },
+  "roomDetailsPasswordFieldLabel": "Новый пароль",
+  "roomDetailsPasswordShow": "Показать пароль",
+  "roomDetailsPasswordHide": "Скрыть пароль",
+  "@roomDetailsPasswordFieldLabel": {
+    "description": "Label of the password text field."
+  },
+  "roomDetailsPasswordRemoveAction": "Удалить пароль",
+  "@roomDetailsPasswordRemoveAction": {
+    "description": "Action that clears the conversation password."
+  },
+  "roomDetailsPasswordRemoveDialogTitle": "Удалить пароль?",
+  "@roomDetailsPasswordRemoveDialogTitle": {
+    "description": "Title of the dialog confirming that the conversation password is removed."
+  },
+  "roomDetailsPasswordRemoveDialogMessage": "Ссылка позволит присоединиться любому без пароля.",
+  "@roomDetailsPasswordRemoveDialogMessage": {
+    "description": "Body of the dialog confirming that the conversation password is removed."
+  },
+  "roomDetailsPasswordRemoveDialogConfirm": "Удалить",
+  "@roomDetailsPasswordRemoveDialogConfirm": {
+    "description": "Confirm button that clears the conversation password."
+  },
+  "roomDetailsPasswordRejected": "Сервер отклонил этот пароль.",
+  "@roomDetailsPasswordRejected": {
+    "description": "Message shown when the server rejects a password and sends no explanation."
+  },
+  "roomDetailsLobbyLabel": "Лобби",
+  "roomDetailsBreakoutLabel": "Выделенные комнаты",
+  "roomDetailsBreakoutNotConfigured": "Пока нет",
+  "roomDetailsBreakoutStopped": "Созданы, не запущены",
+  "roomDetailsBreakoutStarted": "Запущены",
+  "roomDetailsBreakoutAssistanceRequested": "Запущены — {rooms} просят модератора",
+  "@roomDetailsBreakoutAssistanceRequested": {
+    "placeholders": {
+      "rooms": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDetailsBreakoutCreate": "Создать выделенные комнаты",
+  "roomDetailsBreakoutCreateDialogTitle": "Сколько выделенных комнат?",
+  "roomDetailsBreakoutFewer": "На одну комнату меньше",
+  "roomDetailsBreakoutMore": "На одну комнату больше",
+  "roomDetailsBreakoutModeAutomatic": "Разделить всех поровну",
+  "roomDetailsBreakoutModeManual": "Сами распределим людей",
+  "roomDetailsBreakoutModeFree": "Пусть люди выбирают комнату сами",
+  "roomDetailsBreakoutAssignTitle": "Кому куда",
+  "roomDetailsBreakoutAssignRoom": "Комната {number}",
+  "@roomDetailsBreakoutAssignRoom": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDetailsBreakoutAssignUnassigned": "Не назначен",
+  "roomDetailsBreakoutAssignConfirm": "Создать",
+  "roomDetailsBreakoutSwitch": "Перейти в другую комнату",
+  "roomDetailsBreakoutSwitchTitle": "Какая комната?",
+  "roomDetailsBreakoutSwitchEmpty": "Сейчас ни одна выделенная комната не открыта.",
+  "roomDetailsBreakoutSwitched": "Вы теперь в {name}.",
+  "@roomDetailsBreakoutSwitched": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDetailsBreakoutStart": "Запустить выделенные комнаты",
+  "roomDetailsBreakoutStop": "Остановить выделенные комнаты",
+  "roomDetailsBreakoutBroadcast": "Сообщение всем выделенным комнатам",
+  "roomDetailsBreakoutBroadcastHint": "Одно сообщение, отправляемое в каждую выделенную комнату",
+  "roomDetailsBreakoutBroadcastSend": "Отправить",
+  "roomDetailsBreakoutRemove": "Удалить выделенные комнаты",
+  "roomDetailsBreakoutRemoveDialogTitle": "Удалить выделенные комнаты?",
+  "roomDetailsBreakoutRemoveDialogMessage": "Выделенные комнаты и их чаты будут удалены. Основной диалог останется.",
+  "roomDetailsBreakoutRemoveDialogConfirm": "Удалить",
+  "roomDetailsBreakoutRequestAssistance": "Попросить модератора подойти",
+  "roomDetailsBreakoutWithdrawAssistance": "Отменить запрос модератора",
+  "@roomDetailsLobbyLabel": {
+    "description": "Label of the lobby switch."
+  },
+  "roomDetailsLobbyOff": "Всем можно участвовать",
+  "@roomDetailsLobbyOff": {
+    "description": "Subtitle shown while the lobby is off."
+  },
+  "roomDetailsLobbyOn": "Только модераторы могут участвовать",
+  "@roomDetailsLobbyOn": {
+    "description": "Subtitle shown while the lobby is on without an end time."
+  },
+  "roomDetailsLobbyOnUntil": "Только модераторы до {time}",
+  "@roomDetailsLobbyOnUntil": {
+    "description": "Subtitle shown while the lobby is on and lifts itself at a set time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDetailsLobbyDialogTitle": "Открыть лобби",
+  "@roomDetailsLobbyDialogTitle": {
+    "description": "Title of the dialog that turns the lobby on."
+  },
+  "roomDetailsLobbyDialogMessage": "Пока лобби открыто, только модераторы могут читать, писать и звонить. Выберите, когда оно должно открыться, или оставьте открытию модератора.",
+  "@roomDetailsLobbyDialogMessage": {
+    "description": "Body of the dialog that turns the lobby on."
+  },
+  "roomDetailsLobbyTimerNone": "Без конечного времени",
+  "@roomDetailsLobbyTimerNone": {
+    "description": "Option that keeps the lobby on until a moderator turns it off."
+  },
+  "roomDetailsLobbyTimerPick": "Выбрать дату и время",
+  "@roomDetailsLobbyTimerPick": {
+    "description": "Option that opens the pickers for the lobby end time."
+  },
+  "roomDetailsLobbyDialogConfirm": "Открыть лобби",
+  "@roomDetailsLobbyDialogConfirm": {
+    "description": "Confirm button that turns the lobby on."
+  },
+  "roomDetailsSipLabel": "Телефон и SIP dial-in",
+  "@roomDetailsSipLabel": {
+    "description": "Label of the SIP dial-in room setting."
+  },
+  "roomDetailsSipDisabled": "Выключено",
+  "@roomDetailsSipDisabled": {
+    "description": "SIP room setting option that disables dial-in."
+  },
+  "roomDetailsSipWithPin": "Включено с личным PIN",
+  "@roomDetailsSipWithPin": {
+    "description": "SIP room setting option that requires each attendee's PIN."
+  },
+  "roomDetailsSipWithoutPin": "Включено без PIN-кода",
+  "@roomDetailsSipWithoutPin": {
+    "description": "SIP room setting option that allows dial-in without a PIN."
+  },
+  "roomDetailsSipDialogTitle": "Телефон и SIP dial-in",
+  "@roomDetailsSipDialogTitle": {
+    "description": "Title of the SIP dial-in mode picker."
+  },
+  "roomDetailsSipNotConfigured": "SIP-вход не настроен на этом сервере.",
+  "@roomDetailsSipNotConfigured": {
+    "description": "Error shown when a server advertises SIP but has no configured bridge."
+  },
+  "roomDetailsSipDialInHeader": "Информация о входе",
+  "roomDetailsSipInstructionsLoadError": "Не удалось загрузить инструкции по входу.",
+  "roomDetailsSipInstructionsUnavailable": "Сервер не предоставил инструкции по входу.",
+  "roomDetailsSipMeetingId": "ID встречи",
+  "roomDetailsSipPersonalPin": "Ваш PIN",
+  "roomDetailsSipPinUnavailable": "Сервер ещё не предоставил ваш PIN.",
+  "roomDetailsMeetingAction": "Запланировать встречу",
+  "roomDetailsMeetingHint": "Создаёт событие и приглашает участников",
+  "roomDetailsMeetingCalendarLabel": "Календарь",
+  "roomDetailsMeetingTitleLabel": "Название",
+  "roomDetailsMeetingStartLabel": "Начинается",
+  "roomDetailsMeetingDurationLabel": "Длится",
+  "roomDetailsMeetingConfirm": "Запланировать",
+  "roomDetailsMeetingScheduled": "Встреча в календаре",
+  "roomDetailsMeetingNoCalendars": "У этого аккаунта нет календаря для записи.",
+  "roomDetailsMeetingCalendarRefused": "Этот календарь не принял встречу. Попробуйте другой.",
+  "roomDetailsMeetingNoEmail": "У вашего аккаунта нет адреса электронной почты, поэтому никого пригласить нельзя.",
+  "roomDetailsMeetingStartInThePast": "Выберите момент в будущем.",
+  "roomDetailsMeetingEndBeforeStart": "Встреча должна заканчиваться после начала.",
+  "roomDetailsMeetingFailed": "Не удалось запланировать встречу.",
+  "roomDetailsMeetingAmbiguous": "Ответ так и не пришёл. Проверьте календарь перед повторной попыткой — вторая попытка пригласит всех дважды.",
+  "roomDetailsMeetingDurationMinutes": "{minutes, plural, =1{1 минута} few{{minutes} минуты} other{{minutes} минут}}",
+  "@roomDetailsMeetingDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDetailsUnbindAction": "Оставить этот диалог",
+  "roomDetailsUnbindHint": "Отделить его от события, для которого он был создан, чтобы он остался после него",
+  "roomDetailsUnbindConfirm": "Диалог останется после удаления события, к которому он относится. Это нельзя отменить здесь.",
+  "roomDetailsUnbindDone": "Теперь диалог существует сам по себе",
+  "roomDetailsUnbindKeptAsPhoneRoom": "Диалог сохранён как постоянная телефонная комната",
+  "roomDetailsListableLabel": "Кто может найти этот диалог",
+  "@roomDetailsListableLabel": {
+    "description": "Opens the discovery scope of an open conversation."
+  },
+  "roomDetailsListableParticipants": "Только его участники",
+  "roomDetailsListableRegular": "Любой с аккаунтом",
+  "roomDetailsListableEveryone": "Все, включая гостевые аккаунты",
+  "roomDetailsReadOnlyToggleLabel": "Только чтение",
+  "@roomDetailsReadOnlyToggleLabel": {
+    "description": "Label of the read-only switch."
+  },
+  "roomDetailsReadOnlyToggleOn": "Никто не может писать или звонить",
+  "@roomDetailsReadOnlyToggleOn": {
+    "description": "Subtitle shown while the conversation is read-only."
+  },
+  "roomDetailsReadOnlyToggleOff": "Всем можно писать",
+  "@roomDetailsReadOnlyToggleOff": {
+    "description": "Subtitle shown while the conversation is read-write."
+  },
+  "roomDetailsReadOnlyDialogTitle": "Заблокировать диалог?",
+  "@roomDetailsReadOnlyDialogTitle": {
+    "description": "Title of the dialog that turns read-only mode on."
+  },
+  "roomDetailsReadOnlyDialogMessage": "Никто не сможет отправлять сообщения или начинать звонок, пока модератор не разблокирует его снова.",
+  "@roomDetailsReadOnlyDialogMessage": {
+    "description": "Body of the dialog that turns read-only mode on."
+  },
+  "roomDetailsReadOnlyDialogConfirm": "Заблокировать",
+  "@roomDetailsReadOnlyDialogConfirm": {
+    "description": "Confirm button that turns read-only mode on."
+  },
+  "roomDetailsAvatarAction": "Картинка диалога",
+  "@roomDetailsAvatarAction": {
+    "description": "Action that opens the conversation avatar options."
+  },
+  "roomDetailsAvatarDialogTitle": "Картинка диалога",
+  "@roomDetailsAvatarDialogTitle": {
+    "description": "Title of the dialog that picks an emoji as the conversation picture."
+  },
+  "roomDetailsAvatarDialogMessage": "Выберите эмодзи для использования в качестве картинки диалога.",
+  "@roomDetailsAvatarDialogMessage": {
+    "description": "Body of the dialog that picks an emoji as the conversation picture."
+  },
+  "roomDetailsAvatarSetAction": "Использовать это эмодзи",
+  "roomDetailsAvatarColorLabel": "Цвет фона",
+  "roomDetailsAvatarColorDefault": "Как в светлой или тёмной теме",
+  "roomDetailsChatBackgroundAction": "Фон чата",
+  "roomDetailsAvatarColorSemantics": "Цвет {color}",
+  "@roomDetailsAvatarColorSemantics": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "@roomDetailsAvatarSetAction": {
+    "description": "Confirm button that sets the picked emoji as the conversation picture."
+  },
+  "roomDetailsAvatarRemoveAction": "Удалить картинку",
+  "@roomDetailsAvatarRemoveAction": {
+    "description": "Action that removes a custom conversation picture."
+  },
+  "roomDetailsAvatarEmojiSemantics": "Эмодзи {emoji}",
+  "@roomDetailsAvatarEmojiSemantics": {
+    "description": "Accessibility label of one selectable emoji.",
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDetailsBanParticipant": "Заблокировать из диалога",
+  "@roomDetailsBanParticipant": {
+    "description": "Moderation action that bans one attendee."
+  },
+  "roomDetailsBanDialogTitle": "Заблокировать этого участника?",
+  "@roomDetailsBanDialogTitle": {
+    "description": "Title of the dialog confirming a ban."
+  },
+  "roomDetailsBanDialogMessage": "{name} будет удалён из диалога и не сможет вернуться, пока блокировка не будет снята.",
+  "@roomDetailsBanDialogMessage": {
+    "description": "Body of the dialog confirming a ban.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDetailsBanNoteLabel": "Причина (видна только модераторам)",
+  "@roomDetailsBanNoteLabel": {
+    "description": "Label of the optional internal ban note field."
+  },
+  "roomDetailsBanDialogConfirm": "Заблокировать",
+  "@roomDetailsBanDialogConfirm": {
+    "description": "Confirm button that bans an attendee."
+  },
+  "roomDetailsBansAction": "Заблокированные участники",
+  "@roomDetailsBansAction": {
+    "description": "Action that opens the list of bans on the conversation."
+  },
+  "roomDetailsBansDialogTitle": "Заблокированные участники",
+  "@roomDetailsBansDialogTitle": {
+    "description": "Title of the dialog listing the bans on the conversation."
+  },
+  "roomDetailsBansEmpty": "Никто не заблокирован.",
+  "@roomDetailsBansEmpty": {
+    "description": "Message shown when the conversation has no bans."
+  },
+  "roomDetailsBansLoadError": "Не удалось загрузить список блокировок.",
+  "@roomDetailsBansLoadError": {
+    "description": "Message shown when the ban list fails to load."
+  },
+  "roomDetailsUnbanAction": "Снять блокировку",
+  "@roomDetailsUnbanAction": {
+    "description": "Action that lifts one ban."
+  },
+  "roomDetailsBanRejected": "Сервер отклонил эту блокировку.",
+  "@roomDetailsBanRejected": {
+    "description": "Message shown when the server refuses a ban."
+  },
+  "roomDetailsClearHistoryAction": "Очистить историю диалога",
+  "@roomDetailsClearHistoryAction": {
+    "description": "Destructive moderator action that clears the conversation history for everyone."
+  },
+  "roomDetailsClearHistoryDialogTitle": "Очистить историю диалога?",
+  "@roomDetailsClearHistoryDialogTitle": {
+    "description": "Title of the dialog confirming conversation history clearing."
+  },
+  "roomDetailsClearHistoryDialogMessage": "Это навсегда удаляет сообщения и темы всех участников этого диалога. Это нельзя отменить.",
+  "@roomDetailsClearHistoryDialogMessage": {
+    "description": "Warning shown before conversation history is cleared."
+  },
+  "roomDetailsClearHistoryConfirm": "Очистить историю",
+  "@roomDetailsClearHistoryConfirm": {
+    "description": "Button that confirms conversation history clearing."
+  },
+  "roomDetailsClearHistorySucceeded": "История диалога очищена.",
+  "@roomDetailsClearHistorySucceeded": {
+    "description": "Confirmation shown after conversation history was cleared and refreshed."
+  },
+  "roomDetailsClearHistoryExternalCopiesWarning": "История диалога очищена здесь. Внешние сервисы могут сохранять копии.",
+  "@roomDetailsClearHistoryExternalCopiesWarning": {
+    "description": "Warning shown after a 202 clear-history success."
+  },
+  "roomDetailsClearHistoryRefreshFailed": "История диалога очищена, но последний статус диалога сейчас загрузить не удалось. Переоткройте диалог, чтобы обновить его.",
+  "@roomDetailsClearHistoryRefreshFailed": {
+    "description": "Success message shown when the destructive request succeeded but its follow-up refresh failed."
+  },
+  "roomDetailsEmailInvitationsAction": "Пригласить по электронной почте из файла CSV",
+  "@roomDetailsEmailInvitationsAction": {
+    "description": "Moderator action that uploads a CSV of e-mail addresses as conversation invitations."
+  },
+  "roomDetailsEmailInvitationsFileTypeLabel": "Файл CSV",
+  "@roomDetailsEmailInvitationsFileTypeLabel": {
+    "description": "Label of the file type group offered by the CSV file picker."
+  },
+  "roomDetailsEmailInvitationsFileTooLarge": "Этот файл больше {limit} КБ. Разделите список и импортируйте частями.",
+  "@roomDetailsEmailInvitationsFileTooLarge": {
+    "description": "Refusal shown before uploading when the chosen CSV exceeds the client-side size bound.",
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDetailsEmailInvitationsFileUnreadable": "Этот файл не удалось прочитать.",
+  "@roomDetailsEmailInvitationsFileUnreadable": {
+    "description": "Error shown when the chosen file cannot be read from the device."
+  },
+  "roomDetailsEmailInvitationsPreviewTitle": "Предпросмотр импорта",
+  "@roomDetailsEmailInvitationsPreviewTitle": {
+    "description": "Title of the dialog showing what a CSV import would do."
+  },
+  "roomDetailsEmailInvitationsPreviewNothingSent": "Ничего не отправлено. Это только предпросмотр того, что сервер нашёл в файле.",
+  "@roomDetailsEmailInvitationsPreviewNothingSent": {
+    "description": "Statement that the preview is side-effect free."
+  },
+  "roomDetailsEmailInvitationsPreviewInvites": "{count, plural, =0{Нет адресов для приглашения} =1{1 адрес будет приглашен} few{{count} адреса будут приглашены} other{{count} адресов будут приглашены}}",
+  "@roomDetailsEmailInvitationsPreviewInvites": {
+    "description": "How many addresses the server would invite.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDetailsEmailInvitationsPreviewDuplicates": "{count, plural, =0{Нет дубликатов} =1{1 адрес уже приглашён или повторяется} few{{count} адреса уже приглашённые или повторяются} other{{count} адресов уже приглашённых или повторяется}}",
+  "@roomDetailsEmailInvitationsPreviewDuplicates": {
+    "description": "How many addresses the server would skip as duplicates.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDetailsEmailInvitationsSendConfirm": "Отправить приглашения",
+  "@roomDetailsEmailInvitationsSendConfirm": {
+    "description": "Button that turns the preview into a real send."
+  },
+  "roomDetailsEmailInvitationsSent": "{count, plural, =1{1 приглашение отправлено.} few{{count} приглашения отправлено.} other{{count} приглашений отправлено.}}",
+  "@roomDetailsEmailInvitationsSent": {
+    "description": "Confirmation shown after invitations really went out.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDetailsEmailInvitationsInvalidRows": "Сервер отклонил файл и ничего не импортировал. Невалидные строки: {lines}.",
+  "@roomDetailsEmailInvitationsInvalidRows": {
+    "description": "Error listing the CSV line numbers the server rejected.",
+    "placeholders": {
+      "lines": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDetailsEmailInvitationsFileRejected": "Сервер не смог прочитать этот файл. Первая строка должна быть заголовком, содержащим колонку \"email\".",
+  "@roomDetailsEmailInvitationsFileRejected": {
+    "description": "Error shown when the server refused the file itself rather than individual rows."
+  },
+  "roomDetailsEmailInvitationsUncertain": "Связь оборвалась, пока приглашения отправлялись, поэтому неизвестно, вышли ли они. Проверьте список участников перед повторной попыткой — ничего не повторяется автоматически.",
+  "@roomDetailsEmailInvitationsUncertain": {
+    "description": "Error shown when a real send ended without a usable answer."
+  },
+  "roomDetailsResendInvitationsAction": "Повторно отправить приглашения по электронной почте",
+  "@roomDetailsResendInvitationsAction": {
+    "description": "Moderator action that mails every e-mail attendee their invitation again."
+  },
+  "roomDetailsResendInvitationsDialogTitle": "Повторно отправить приглашения по электронной почте?",
+  "@roomDetailsResendInvitationsDialogTitle": {
+    "description": "Title of the dialog confirming a resend to every e-mail attendee."
+  },
+  "roomDetailsResendInvitationsDialogMessage": "Каждый участник по электронной почте этого диалога снова получит своё приглашение.",
+  "@roomDetailsResendInvitationsDialogMessage": {
+    "description": "Body of the dialog confirming a resend to every e-mail attendee."
+  },
+  "roomDetailsResendInvitationsConfirm": "Повторить",
+  "@roomDetailsResendInvitationsConfirm": {
+    "description": "Confirming button of the resend dialog."
+  },
+  "roomDetailsResendInvitationsSent": "Приглашения отправлены снова.",
+  "@roomDetailsResendInvitationsSent": {
+    "description": "Confirmation shown after every e-mail attendee was mailed again."
+  },
+  "roomDetailsResendInvitation": "Повторить приглашение",
+  "@roomDetailsResendInvitation": {
+    "description": "Participant menu action that mails one e-mail attendee their invitation again."
+  },
+  "roomDetailsResendInvitationSent": "Приглашение отправлено снова.",
+  "@roomDetailsResendInvitationSent": {
+    "description": "Confirmation shown after one e-mail attendee was mailed again."
+  },
+  "roomDetailsConversationTagsAction": "Теги диалога",
+  "@roomDetailsConversationTagsAction": {
+    "description": "Action that manages this participant's tags for a conversation."
+  },
+  "roomDetailsConversationTagsSelectedCount": "Выбрано: {count}",
+  "@roomDetailsConversationTagsSelectedCount": {
+    "description": "Number of tags currently assigned to the conversation.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDetailsConversationTagsDialogTitle": "Теги диалога",
+  "@roomDetailsConversationTagsDialogTitle": {
+    "description": "Title of the conversation tag assignment dialog."
+  },
+  "roomDetailsConversationTagsDialogHint": "Выберите теги, которыми этот диалог организуется для вашего аккаунта.",
+  "@roomDetailsConversationTagsDialogHint": {
+    "description": "Explanation of the per-account tag assignment."
+  },
+  "roomDetailsConversationTagsEmpty": "Создайте собственный тег в Nextcloud Talk, прежде чем назначать его здесь.",
+  "@roomDetailsConversationTagsEmpty": {
+    "description": "Empty state when the user owns no custom conversation tags."
+  },
+  "roomDetailsConversationTagsSave": "Сохранить теги",
+  "@roomDetailsConversationTagsSave": {
+    "description": "Button that replaces the conversation's complete tag assignment."
+  },
+  "roomDetailsConversationTagsSaved": "Теги диалога обновлены.",
+  "@roomDetailsConversationTagsSaved": {
+    "description": "Confirmation after the server returned the updated conversation."
+  },
+  "roomDetailsConversationTagsUnsupported": "Этот сервер больше не поддерживает теги диалогов.",
+  "@roomDetailsConversationTagsUnsupported": {
+    "description": "Message shown when a fresh capability read no longer admits tags."
+  },
+  "roomDetailsAvatarPickImage": "Выбрать картинку",
+  "@roomDetailsAvatarPickImage": {
+    "description": "Button that opens the gallery to pick a conversation picture."
+  },
+  "roomDetailsAvatarTypeRejected": "Только квадратный PNG или JPEG подходит в качестве картинки диалога.",
+  "@roomDetailsAvatarTypeRejected": {
+    "description": "Message shown when the picked file is not a type the server accepts."
+  },
+  "roomDetailsAvatarTooLarge": "Эта картинка слишком большая.",
+  "@roomDetailsAvatarTooLarge": {
+    "description": "Message shown when the picked picture exceeds the upload limit."
+  },
+  "roomDetailsAvatarRejected": "Сервер не принял эту картинку.",
+  "@roomDetailsAvatarRejected": {
+    "description": "Message shown when the server refuses an avatar upload without an explanation."
+  },
+  "messageActionPin": "Закрепить сообщение",
+  "messageActionUnpin": "Открепить сообщение",
+  "messagePinned": "Сообщение закреплено",
+  "messageUnpinned": "Сообщение откреплено",
+  "pinnedMessageLabel": "Закреплённое сообщение",
+  "pinnedMessageUntil": "Закреплено до {moment}",
+  "@pinnedMessageUntil": {
+    "placeholders": {
+      "moment": {
+        "type": "String"
+      }
+    }
+  },
+  "pinnedMessageOpen": "Показать закреплённое сообщение",
+  "pinnedMessageHide": "Скрыть для меня",
+  "messageActionRemind": "Напомнить мне",
+  "reminderTitle": "Напомнить мне о этом сообщении",
+  "reminderLaterToday": "Позже сегодня",
+  "reminderTomorrow": "Завтра утром",
+  "reminderThisWeekend": "В эти выходные",
+  "reminderNextWeek": "На следующей неделе",
+  "reminderCustom": "Выбрать дату и время",
+  "reminderRemove": "Удалить напоминание",
+  "reminderSet": "Напоминание установлено на {time}",
+  "@reminderSet": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderRemoved": "Напоминание удалено",
+  "reminderExisting": "Напоминание установлено на {time}",
+  "@reminderExisting": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduleMessage": "Отправить позже",
+  "scheduleMessageTitle": "Отправить это сообщение позже",
+  "scheduleMessageSet": "Сообщение запланировано на {time}",
+  "@scheduleMessageSet": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduledMessagesTitle": "Запланированные сообщения",
+  "scheduledMessagesOpen": "Запланированные сообщения",
+  "scheduledMessagesEmpty": "Ничего не запланировано в этом диалоге.",
+  "scheduledMessageDelete": "Удалить запланированное сообщение",
+  "scheduledMessageDeleted": "Запланированное сообщение удалено",
+  "scheduleTimeInPast": "Выберите время в будущем.",
+  "roomDetailsSharedItemsAction": "Поделённые элементы",
+  "sharedItemsTitle": "Поделённые элементы",
+  "sharedItemsEmpty": "В этой категории ещё ничего не поделили.",
+  "sharedItemsLoadMore": "Загрузить ещё",
+  "sharedItemsCategoryAudio": "Аудио",
+  "sharedItemsCategoryDeckCards": "Карточки дестка",
+  "sharedItemsCategoryFiles": "Файлы",
+  "sharedItemsCategoryLocations": "Локации",
+  "sharedItemsCategoryMedia": "Медиа",
+  "sharedItemsCategoryOther": "Другое",
+  "sharedItemsCategoryPinned": "Закреплённое",
+  "sharedItemsCategoryPolls": "Опросы",
+  "sharedItemsCategoryRecordings": "Записи",
+  "sharedItemsCategoryVoice": "Голосовые сообщения",
+  "sharedItemsUnsupported": "Поделённые элементы недоступны для этого диалога.",
+  "sharedItemsLobbyRestricted": "Поделённые элементы скрыты, пока вы ждёте в лобби.",
+  "sharedItemsInvalidResponse": "Сервер вернул невалидный ответ с поделёнными элементами.",
+  "messageActionTranslate": "Перевести",
+  "translationTitle": "Перевести сообщение",
+  "translationFrom": "Перевести с",
+  "translationTo": "Перевести на",
+  "translationDetectLanguage": "Определить язык",
+  "translationAction": "Перевести",
+  "translationAiNotice": "Этот перевод сгенерирован ИИ и может содержать ошибки.",
+  "translationCopy": "Копировать переведённый текст",
+  "translationCopied": "Перевод скопирован в буфер обмена",
+  "translationCopyFailed": "Не удалось скопировать перевод.",
+  "translationUnavailable": "Перевод сообщений недоступен на этом сервере.",
+  "translationInvalidInput": "Это сообщение или выбор языка нельзя перевести.",
+  "translationInvalidResponse": "Сервер вернул невалидный ответ перевода.",
+  "pollCreateTitle": "Создать опрос",
+  "pollCreated": "Опрос создан",
+  "pollCreateAction": "Создать",
+  "pollVoteAction": "Голосовать",
+  "pollQuestion": "Вопрос",
+  "pollQuestionRequired": "Введите вопрос.",
+  "pollOption": "Вариант {number}",
+  "@pollOption": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "pollOptionRequired": "Введите вариант.",
+  "pollAddOption": "Добавить вариант",
+  "pollRemoveOption": "Удалить вариант",
+  "pollMultipleAnswers": "Разрешить несколько ответов",
+  "pollHiddenResults": "Скрыть результаты до окончания опроса",
+  "pollSelectOption": "Выберите хотя бы один вариант.",
+  "pollUnsupported": "Опросы недоступны в этом диалоге.",
+  "pollPermissionDenied": "Вы не можете создавать или голосовать в этом опросе.",
+  "pollRateLimited": "Слишком много запросов на опросы. Попробуйте позже.",
+  "pollAmbiguous": "Сервер мог принять это действие. Обновите диалог перед повторной попыткой.",
+  "pollFailed": "Не удалось выполнить действие опроса.",
+  "pollSignInAgain": "Войдите в этот аккаунт снова.",
+  "pollMenuAction": "Опрос",
+  "pollEndAction": "Завершить опрос",
+  "pollEndConfirm": "Завершить этот опрос? Участники больше не смогут голосовать.",
+  "pollClosed": "Опрос завершён",
+  "pollExportAction": "Экспортировать результаты",
+  "pollExportCsv": "Экспорт CSV",
+  "pollExportOds": "Экспорт ODS",
+  "pollExportSaved": "Результаты сохранены",
+  "pollExportFailed": "Не удалось сохранить результаты.",
+  "pollDraftsTitle": "Черновики опросов",
+  "pollSaveDraft": "Сохранить черновик",
+  "pollDraftSaved": "Черновик сохранён",
+  "pollEditDraft": "Изменить черновик",
+  "pollNewDraft": "Новый черновик",
+  "pollPublishDraft": "Опубликовать как новый опрос",
+  "pollPublishDraftConfirm": "Это создаст новый опрос. Черновик останется доступным.",
+  "pollDeleteDraft": "Удалить черновик",
+  "pollDeleteDraftConfirm": "Удалить этот переиспользуемый черновик?",
+  "pollDraftsEmpty": "Нет черновиков в этом диалоге.",
+  "pollMaxVotes": "Максимальное число голосов",
+  "pollUnlimitedVotes": "Без ограничения",
+  "pollTextTooLong": "Текст опроса слишком длинный.",
+  "pollChecking": "Проверка поддержки опросов…",
+  "pollLoading": "Загрузка опроса…",
+  "pollReloadAction": "Попробовать снова",
+  "pollOpenAction": "Открыть опрос {name}",
+  "@pollOpenAction": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "typingOne": "{name} печатает…",
+  "@typingOne": {
+    "description": "Typing indicator for one participant.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "typingTwo": "{first} и {second} печатают…",
+  "@typingTwo": {
+    "description": "Typing indicator for two participants.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "typingThree": "{first}, {second} и {third} печатают…",
+  "@typingThree": {
+    "description": "Typing indicator for three participants.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      },
+      "third": {
+        "type": "String"
+      }
+    }
+  },
+  "typingOneOther": "{first}, {second}, {third} и ещё 1 человек печатает…",
+  "@typingOneOther": {
+    "description": "Typing indicator for four participants.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      },
+      "third": {
+        "type": "String"
+      }
+    }
+  },
+  "typingOthers": "{first}, {second}, {third} и ещё {count} печатают…",
+  "@typingOthers": {
+    "description": "Typing indicator for five or more participants.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      },
+      "third": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "certificateUnverifiedTitle": "Непроверенный сертификат сервера",
+  "certificateUnverifiedBody": "{host} предъявил сертификат, который это устройство не может проверить. Продолжайте только в том случае, если отпечаток ниже — тот, что показывает ваш сервер.",
+  "@certificateUnverifiedBody": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "certificateFingerprintLabel": "Отпечаток SHA-256",
+  "certificateTrustAction": "Доверять и продолжить",
+  "certificateChangedTitle": "Сертификат сервера изменился",
+  "certificateChangedBody": "{host} теперь предъявляет другой сертификат, чем тот, которому доверяет этот аккаунт. Если вы сами заменили сертификат, удалите аккаунт и добавьте снова.",
+  "@certificateChangedBody": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "attachFromServer": "Файл с Nextcloud",
+  "remoteFilesTitle": "Файлы",
+  "remoteFilesEmpty": "Эта папка пуста.",
+  "remoteFilesTruncated": "Показаны первые {count} элементов этой папки.",
+  "@remoteFilesTruncated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "remoteFilesLoadFailed": "Не удалось загрузить эту папку.",
+  "remoteFilesSignInAgain": "Этот аккаунт должен войти снова.",
+  "remoteFilesShareTitle": "Поделить этот файл в диалоге?",
+  "remoteFilesShareBody": "{name} остаётся на вашем сервере. Все в этом диалоге получат доступ к нему, пока вы не уберёте поделение в Файлах.",
+  "@remoteFilesShareBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "remoteFilesShareAction": "Поделить",
+  "remoteFilesShared": "Файл поделён в диалог.",
+  "remoteFilesShareFailed": "Не удалось поделить файл.",
+  "remoteFilesShareForbidden": "Этот аккаунт не может поделить этот файл здесь.",
+  "openConversations": "Открытые диалоги",
+  "openConversationsEmpty": "Этот сервер не публикует открытых диалогов.",
+  "openConversationsJoin": "Присоединиться",
+  "federationInvitationsCount": "{count, plural, =1{1 приглашение в диалог на другом сервере} few{{count} приглашения в диалоги на других серверах} other{{count} приглашений в диалоги на других серверах}}",
+  "federationInvitationsShow": "Показать",
+  "federationInvitationsTitle": "Федеративные приглашения",
+  "federationInvitationsEmpty": "Нет ожидающих приглашений.",
+  "federationInvitationFrom": "От {inviter} на {server}",
+  "federationInvitationAccept": "Принять",
+  "federationInvitationDecline": "Отклонить",
+  "federationInvitationAccepted": "Приглашение принято. Диалог теперь в вашем списке.",
+  "federationInvitationDeclined": "Приглашение отклонено.",
+  "federationInvitationGone": "Это приглашение больше недоступно.",
+  "federationInvitationFailed": "Не удалось обработать приглашение. Попробуйте позже.",
+  "@federationInvitationsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@federationInvitationFrom": {
+    "placeholders": {
+      "inviter": {
+        "type": "String"
+      },
+      "server": {
+        "type": "String"
+      }
+    }
+  },
+  "openConversationsPasswordTitle": "В этом диалоге есть пароль",
+  "openConversationsPasswordLabel": "Пароль диалога",
+  "openConversationsJoined": "Вы присоединились к диалогу.",
+  "newConversationErrorUnavailable": "Этот диалог больше не открыт.",
+  "newConversationErrorPasswordRejected": "Пароль диалога неверен.",
+  "reminderInboxTitle": "Напоминания",
+  "reminderInboxEmpty": "Нет ожидающих напоминаний.",
+  "reminderInboxUnavailable": "Не удалось прочитать напоминания.",
+  "reminderInboxAccountsUnavailable": "Не удалось прочитать напоминания для: {accounts}",
+  "@reminderInboxAccountsUnavailable": {
+    "placeholders": {
+      "accounts": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderInboxDue": "Наступает {time}",
+  "@reminderInboxDue": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderInboxRemoveFailed": "Не удалось удалить напоминание.",
+  "settingsBotsSection": "Боты",
+  "settingsOpenBotAdmin": "Установленные боты",
+  "settingsOpenBotAdminSubtitle": "Состояние каждого бота на этом сервере",
+  "botAdminEmpty": "На этом сервере не установлено ботов.",
+  "botAdminNotAdministrator": "Этот аккаунт не является администратором этого сервера.",
+  "botAdminUnsupported": "Этот сервер не предоставляет список ботов.",
+  "botAdminUnavailable": "Не удалось прочитать список ботов.",
+  "botAdminStateNoSetup": "Не настроен ни в одном диалоге",
+  "botAdminStateUnavailable": "Недоступен, его приложение не включено",
+  "botAdminWebhookHost": "Хост webhook: {host}",
+  "@botAdminWebhookHost": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "botAdminWebhookHostUnknown": "Не удалось прочитать адрес webhook",
+  "botAdminFailures": "{count, plural, =1{1 сбой} few{{count} сбоя} other{{count} сбоев}}",
+  "@botAdminFailures": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "botAdminLastFailure": "Последний сбой {time}",
+  "@botAdminLastFailure": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "botAdminTruncated": "Показаны только первые {count} ботов.",
+  "@botAdminTruncated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ownTalkSharedHeader": "Внешний вид для всех",
+  "ownTalkSharedIntro": "Применяется ко всем в этом диалоге. Цвет, заданный только на этом устройстве, имеет приоритет.",
+  "ownTalkSharedReadOnly": "Только модераторы могут менять общий внешний вид.",
+  "ownTalkSharedBackground": "Фон чата",
+  "ownTalkSharedOwnBubble": "Пузыри ваших сообщений",
+  "ownTalkSharedOwnText": "Текст ваших сообщений",
+  "ownTalkSharedOtherBubble": "Пузыри сообщений других",
+  "ownTalkSharedOtherText": "Текст сообщений других",
+  "ownTalkSharedQuickEmoji": "Быстрые эмодзи",
+  "ownTalkSharedOwnGroup": "Ваши сообщения",
+  "ownTalkSharedOtherGroup": "Сообщения других",
+  "ownTalkSharedBubbleColor": "Цвет пузыря",
+  "ownTalkSharedTextColor": "Цвет текста",
+  "ownTalkSharedPreviewLabel": "Предпросмотр сообщения",
+  "ownTalkSharedPreviewOther": "Привет!",
+  "ownTalkSharedPreviewOwn": "Привет, как вы?",
+  "ownTalkLocalGroup": "Только на этом устройстве",
+  "ownTalkLocalGroupHint": "Имеет приоритет над общим фоном.",
+  "ownTalkSharedThemeDefault": "Как в теме",
+  "ownTalkSharedColorLabel": "Цвет (#RRGGBB)",
+  "ownTalkEmojiCurrent": "Текущий выбор",
+  "ownTalkEmojiReset": "Использовать стиль темы",
+  "ownTalkSharedReadOnlyMembership": "Этот сервер не умеет читать роли Talk, поэтому никто не может менять общий внешний вид группового диалога.",
+  "ownTalkSharedClearHint": "Оставьте пустым, чтобы следовать теме.",
+  "ownTalkSharedInvalidValue": "Это значение не принято.",
+  "ownTalkSharedSaved": "Общий внешний вид сохранён.",
+  "ownTalkAppearanceChangedNotice": "🎨 Внешний вид диалога изменился",
+  "ownTalkSharedSaveOffline": "Не удаётся сохранить без подключения. Попробуйте снова, когда будете в сети.",
+  "ownTalkSharedSaveFailed": "Не удалось сохранить общий внешний вид.",
+  "ownTalkLocalBackgroundAction": "Фон чата, только на этом устройстве",
+  "ownTalkConflictTitle": "Кто-то изменил это между делом",
+  "ownTalkConflictBody": "Теперь диалог использует эти значения для того, что вы изменили:",
+  "ownTalkConflictLine": "{field}: {value}",
+  "@ownTalkConflictLine": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "ownTalkConflictKeep": "Оставить их",
+  "ownTalkConflictApply": "Применить мой",
+  "ownTalkQuickEmojiSend": "Отправить эмодзи",
+  "ownTalkQuickEmojiSendNamed": "Отправить эмодзи {name}",
+  "@ownTalkQuickEmojiSendNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "colorPaletteCustom": "Свой…",
+  "colorNameWhite": "Белый",
+  "colorNameLemon": "Светло-жёлтый",
+  "colorNameMint": "Мятный",
+  "colorNameSky": "Светло-голубой",
+  "colorNamePink": "Розовый",
+  "colorNameBlue": "Синий",
+  "colorNameNavy": "Тёмно-синий",
+  "colorNameForest": "Тёмно-зелёный",
+  "colorNamePlum": "Сливовый",
+  "colorNameBurgundy": "Винный",
+  "colorNameGraphite": "Графитовый",
+  "colorNameBlack": "Чёрный",
+  "colorNameLavender": "Лавандовый",
+  "colorNamePeach": "Персиковый",
+  "colorNameAqua": "Аква",
+  "colorNameSage": "Шалфейный",
+  "colorNameSand": "Песочный",
+  "colorNameLightGrey": "Светло-серый",
+  "colorNamePeriwinkle": "Перитлевый",
+  "colorNameTeal": "Бирюзовый",
+  "colorNameGreen": "Зелёный",
+  "colorNameOrange": "Оранжевый",
+  "colorNameRed": "Красный",
+  "colorNamePurple": "Фиолетовый",
+  "colorNameIndigo": "Индиго",
+  "colorNameCyan": "Голубой",
+  "colorNameSteelBlue": "Стально-синий",
+  "colorNameSlate": "Сланцевый",
+  "colorNameMoss": "Моховой",
+  "colorNameOlive": "Оливковый",
+  "colorNameRose": "Розовый",
+  "colorNameMagenta": "Пурпурный",
+  "colorNameCoral": "Коралловый",
+  "colorNameTerracotta": "Терракотовый",
+  "colorNameGold": "Золотой",
+  "colorNameBrown": "Коричневый",
+  "colorPickerHue": "Оттенок",
+  "colorPickerShade": "Насыщенность и яркость",
+  "colorPickerPreview": "Предпросмотр цвета {hex}",
+  "@colorPickerPreview": {
+    "placeholders": {
+      "hex": {
+        "type": "String"
+      }
+    }
+  },
+  "ownTalkSharedBackgroundAll": "Фон для всех",
+  "ownTalkBackgroundTabColor": "Цвет",
+  "ownTalkBackgroundTabPreset": "Обои",
+  "ownTalkBackgroundTabPhoto": "Фото",
+  "ownTalkPresetAurora": "Аура",
+  "ownTalkPresetSunset": "Закат",
+  "ownTalkPresetForest": "Лес",
+  "ownTalkPresetOcean": "Океан",
+  "ownTalkPresetDots": "Точки",
+  "ownTalkPresetGrid": "Сетка",
+  "ownTalkPresetLavender": "Лавандовый",
+  "ownTalkPresetPeach": "Персиковый",
+  "ownTalkPresetMint": "Мятный",
+  "ownTalkPresetNebula": "Туманность",
+  "ownTalkPresetBokeh": "Боке",
+  "ownTalkPresetWaves": "Волны",
+  "ownTalkPresetDunes": "Дюны",
+  "ownTalkPresetTopo": "Контуры",
+  "ownTalkPresetStars": "Звёзды",
+  "ownTalkPresetConfetti": "Конфетти",
+  "ownTalkBackgroundPhotoSet": "Ваше фото",
+  "ownTalkBackgroundPhotoPick": "Выбрать фото",
+  "ownTalkBackgroundPhotoChange": "Изменить фото",
+  "ownTalkBackgroundPhotoRemove": "Удалить фото",
+  "ownTalkBackgroundPhotoHint": "JPEG, PNG или WebP, до {size} МБ. Сервер уменьшит его.",
+  "@ownTalkBackgroundPhotoHint": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ownTalkBackgroundPhotoPreview": "Предпросмотр фото фона",
+  "ownTalkBackgroundUploading": "Загрузка фото…",
+  "ownTalkPhotoRejectedType": "Сервер принимает только фото JPEG, PNG или WebP.",
+  "ownTalkPhotoRejectedImage": "Не удалось прочитать этот файл как изображение.",
+  "ownTalkPhotoTooLargeServer": "Сервер отклонил фото как слишком большое.",
+  "ownTalkPhotoQuota": "Хранилище фона на этом сервере заполнено.",
+  "ownTalkPhotoRateLimited": "Слишком много загрузок. Попробуйте позже.",
+  "ownTalkPhotoUnreadable": "Не удалось прочитать фото.",
+  "ownTalkPhotoTooLargeLocal": "Фото не удалось уменьшить до {size} МБ.",
+  "@ownTalkPhotoTooLargeLocal": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ownTalkBackgroundSheetBarrier": "Закрыть выбор фона",
+  "giphySaveFavorite": "Сохранить GIF в избранное",
+  "giphyRemoveFavorite": "Убрать GIF из избранного",
+  "giphyFavoritesError": "Не удалось обновить избранные GIF.",
+  "conversationFilterDrafts": "Черновики",
+  "replyTemplates": "Шаблоны ответов",
+  "newReplyTemplate": "Новый шаблон",
+  "replyTemplateName": "Название шаблона",
+  "replyTemplateText": "Текст ответа",
+  "replyTemplatesEmpty": "У вас пока нет шаблонов ответов.",
+  "personalCollectionError": "Не удалось сохранить изменения.",
+  "messageCollections": "Мои коллекции",
+  "saveToCollection": "Сохранить в коллекцию",
+  "newMessageCollection": "Новая коллекция",
+  "messageCollectionName": "Название коллекции",
+  "messageCollectionsEmpty": "У вас пока нет коллекций.",
+  "messageCollectionEmpty": "В этой коллекции пока нет сообщений.",
+  "personalCollectionLoadError": "Не удалось загрузить сохранённые элементы.",
+  "conversationFilterUndelivered": "Не доставлено",
+  "undeliveredOpenConversation": "Открыть диалог",
+  "sharedChecklist": "Общий чек-лист",
+  "sharedChecklistTitle": "Название списка",
+  "sharedChecklistItems": "Элементы, по одному в строке",
+  "sharedChecklistInsert": "Вставить в сообщение",
+  "unansweredReminder": "Напомнить мне, если никто не ответит",
+  "roomToolFailure": "Не удалось обновить этот элемент. Попробуйте снова.",
+  "roomToolLoadFailure": "Не удалось загрузить текущее состояние.",
+  "giphyMyGifs": "Мои GIF",
+  "giphyMyGifsEmpty": "Используйте звёздочку на результате, чтобы сохранить его сюда.",
+  "giphySearchMyGifs": "Поиск в моих GIF",
+  "giphySendResult": "Отправить GIF: {title}",
+  "@giphySendResult": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedItemsOpenSourceMessage": "Открыть исходное сообщение",
+  "searchMessagesSender": "Отправитель",
+  "searchMessagesPeriod": "Диапазон дат",
+  "searchMessagesFindPerson": "Найти человека",
+  "searchMessagesLoadMore": "Загрузить больше результатов",
+  "searchMessagesLoadMoreError": "Не удалось загрузить больше результатов.",
+  "searchMessagesPreviousMatch": "Предыдущее совпадение",
+  "searchMessagesNextMatch": "Следующее совпадение",
+  "unansweredReminderAlreadyAnswered": "Ответ уже пришёл.",
+  "photoPinsHide": "Скрыть метки",
+  "photoPinsShow": "Показать метки",
+  "photoNotesUnread": "Непрочитанная заметка",
+  "photoPinsCount": "{count, plural, =1{1 метка} few{{count} метки} other{{count} меток}}",
+  "photoPinRepliesCount": "{count, plural, =0{нет ответов} =1{1 ответ} few{{count} ответа} other{{count} ответов}}",
+  "photoPinTold": "{name} добавил метку {number} на фото: {text}",
+  "photoReplyTold": "{name} ответил на метку {number}: {text}",
+  "photoNotesTold": "{name} {count, plural, =1{добавил 1 заметку на фото} few{добавил {count} заметки на фото} other{добавил {count} заметок на фото}}",
+  "@photoPinsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@photoPinRepliesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@photoPinTold": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "number": {
+        "type": "int"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@photoReplyTold": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "number": {
+        "type": "int"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@photoNotesTold": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "photoNotes": "Заметки на фото",
+  "photoAddPin": "Добавить метку",
+  "photoPickPoint": "Нажмите на точку на фото",
+  "photoMovePin": "Нажмите на другое место, чтобы переместить метку",
+  "photoDraft": "Черновик",
+  "photoDiscardTitle": "Отбросить неотправленные заметки?",
+  "photoDiscard": "Отбросить",
+  "photoSyncFailed": "Не удалось обновить заметки. Повторная попытка…",
+  "photoSendFailed": "Не удалось подтвердить доставку. Попробуйте отправить снова.",
+  "photoBackToPins": "Все метки",
+  "photoNoteText": "Что вы хотите указать?",
+  "photoReplyText": "Ответ на эту метку",
+  "photoNoPins": "Пока нет меток",
+  "photoChoosePin": "Выберите метку, чтобы увидеть её ответы",
+  "photoChanged": "Фото изменилось. Откройте текущую версию, чтобы увидеть метки.",
+  "photoNoAccess": "Это фото больше недоступно.",
+  "photoLoadAgain": "Перезагрузить фото",
+  "photoPin": "Метка",
+  "draftHandoffTitle": "Черновики между устройствами",
+  "draftHandoffEnable": "Поделить мои черновики для этого аккаунта",
+  "draftHandoffPrivacy": "Ваш сервер хранит текст и ID цитируемого сообщения.",
+  "draftHandoffEmpty": "Нет черновиков для этого диалога пока.",
+  "draftHandoffVariants": "Выберите версию черновика",
+  "draftHandoffUnavailable": "Не удалось загрузить черновики с других устройств.",
+  "draftHandoffMissingQuote": "Цитируемое сообщение больше недоступно. Удалите цитату или выберите другое сообщение.",
+  "draftHandoffThisDevice": "На этом устройстве",
+  "photoNotesFull": "Это фото или диалог достигли лимита заметок."
+}

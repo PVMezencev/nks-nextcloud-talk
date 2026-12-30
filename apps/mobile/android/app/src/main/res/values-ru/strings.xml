@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="push_action_reply">Ответить</string>
+    <string name="push_action_mark_read">Отметить как прочитанное</string>
+    <string name="push_action_reply_queued">Отправка ответа…</string>
+    <string name="push_action_mark_read_queued">Отмечаю как прочитанное…</string>
+    <string name="push_action_reply_empty">Ответ был пуст, и он не был отправлен.</string>
+    <string name="push_action_reply_failed">Не удалось отправить ответ. Нажмите, чтобы открыть диалог.</string>
+    <string name="push_action_mark_read_failed">Не удалось отметить диалог как прочитанный. Нажмите, чтобы его открыть.</string>
+    <string name="attachment_upload_channel">Отправка сообщений и вложений</string>
+    <string name="attachment_upload_title">Отправка…</string>
+    <string name="unsent_message_title">Ожидание отправки сообщения</string>
+    <string name="unsent_message_left_title">Сообщение ещё не отправлено</string>
+    <string name="unsent_message_left_text">Оно будет отправлено после открытия приложения.</string>
+</resources>

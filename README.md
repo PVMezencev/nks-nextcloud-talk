@@ -23,7 +23,7 @@
 - 📴 **Offline access** - Read cached conversations and history. Messages written offline stay in the outbox until the connection returns.
 - 🖥️ **Desktop controls** - Keep the chat and its details side by side. Right-click a conversation, message or image to open its actions at the pointer. The desktop app can check GitHub Releases for updates.
 - ✍️ **Composing** - Format text with Markdown, schedule a message or send it silently. A paste longer than 4,000 characters or 40 lines becomes a text or Markdown attachment for review.
-- 🌐 **Language and appearance** - Use OwnTalk in English or Czech, switch between light and dark themes, and set a conversation background. Biometric app lock is available on supported devices.
+- 🌐 **Language and appearance** - Use OwnTalk in English, Czech or Russian, switch between light and dark themes, and set a conversation background. Biometric app lock is available on supported devices.
 
 ## Requirements
 
@@ -148,7 +148,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and run `python tool/public_repo_gate.py
 
 GPL-3.0-or-later — see [LICENSE](LICENSE) for details.
 
-Czech emoji names come from Unicode CLDR and use the [Unicode license](https://www.unicode.org/license.txt). The Apollo 8 photograph is credited above.
+Czech emoji names come from Unicode CLDR and use the [Unicode license](https://www.unicode.org/license.txt). Russian emoji names are not translated yet — the search still works via the English names. The Apollo 8 photograph is credited above.
 
 ## Star history
 
