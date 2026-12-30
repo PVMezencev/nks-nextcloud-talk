@@ -10,10 +10,23 @@ FlutterScreenCapture::FlutterScreenCapture(FlutterWebRTCBase* base)
 
 bool FlutterScreenCapture::BuildDesktopSourcesList(const EncodableList& types,
                                                    bool force_reload) {
+  if (base_ == nullptr || base_->desktop_device_ == nullptr) {
+    // No desktop device: nothing can be enumerated at all. Failing here
+    // keeps the error in Dart instead of dereferencing a null device.
+    return false;
+  }
   size_t size = types.size();
   sources_.clear();
+  int failed_types = 0;
   for (size_t i = 0; i < size; i++) {
-    std::string type_str = GetValue<std::string>(types[i]);
+    std::string type_str;
+    try {
+      type_str = GetValue<std::string>(types[i]);
+    } catch (const std::exception& e) {
+      // An unparseable type string is a caller bug, not an OS problem: it is
+      // not retried, and it is not what this list is for either.
+      return false;
+    }
     DesktopType desktop_type = DesktopType::kScreen;
     if (type_str == "screen") {
       desktop_type = DesktopType::kScreen;
@@ -22,28 +35,42 @@ bool FlutterScreenCapture::BuildDesktopSourcesList(const EncodableList& types,
     } else {
       return false;
     }
-    scoped_refptr<RTCDesktopMediaList> source_list;
-    auto it = medialist_.find(desktop_type);
-    if (it != medialist_.end()) {
-      source_list = (*it).second;
-    } else {
-      source_list = base_->desktop_device_->GetDesktopMediaList(desktop_type);
-      source_list->RegisterMediaListObserver(this);
-      medialist_[desktop_type] = source_list;
-    }
-#ifdef __linux__
     try {
+      scoped_refptr<RTCDesktopMediaList> source_list;
+      auto it = medialist_.find(desktop_type);
+      if (it != medialist_.end()) {
+        source_list = (*it).second;
+      } else {
+        source_list = base_->desktop_device_->GetDesktopMediaList(desktop_type);
+        if (!source_list.get()) {
+          // A missing list for one type is not fatal to the others.
+          failed_types++;
+          continue;
+        }
+        source_list->RegisterMediaListObserver(this);
+        medialist_[desktop_type] = source_list;
+      }
+      // Every call into libwebrtc is guarded: on Wayland, updating the list
+      // raises portals instead of failing cleanly, and on X11 it can throw
+      // for the same reason.
       source_list->UpdateSourceList(force_reload, false);
-    } catch (...) {
+      int count = source_list->GetSourceCount();
+      for (int j = 0; j < count; j++) {
+        auto source = source_list->GetSource(j);
+        if (source.get()) {
+          sources_.push_back(source);
+        }
+      }
+    } catch (const std::exception& e) {
+      // A single type failing to enumerate must not lose every other type;
+      // the picker shows what it got, missing what it could not.
+      failed_types++;
       continue;
     }
-#else
-    source_list->UpdateSourceList(force_reload, false);
-#endif
-    int count = source_list->GetSourceCount();
-    for (int j = 0; j < count; j++) {
-      sources_.push_back(source_list->GetSource(j));
-    }
+  }
+  // Every requested type failed and nothing survived: this is not a list.
+  if (failed_types == size && sources_.empty()) {
+    return false;
   }
   return true;
 }
@@ -51,42 +78,62 @@ bool FlutterScreenCapture::BuildDesktopSourcesList(const EncodableList& types,
 void FlutterScreenCapture::GetDesktopSources(
     const EncodableList& types,
     std::unique_ptr<MethodResultProxy> result) {
-  if (!BuildDesktopSourcesList(types, true)) {
-    result->Error("Bad Arguments", "Failed to get desktop sources");
-    return;
-  }
+  try {
+    if (!BuildDesktopSourcesList(types, true)) {
+      result->Error("Bad Arguments", "Failed to get desktop sources");
+      return;
+    }
 
-  EncodableList sources;
-  for (auto source : sources_) {
-    EncodableMap info;
-    info[EncodableValue("id")] = EncodableValue(source->id().std_string());
-    info[EncodableValue("name")] =
-        EncodableValue(SanitizeUtf8ForFlutter(source->name().std_string()));
-    info[EncodableValue("type")] =
-        EncodableValue(source->type() == kWindow ? "window" : "screen");
-    // TODO "thumbnailSize"
-    info[EncodableValue("thumbnailSize")] = EncodableMap{
-        {EncodableValue("width"), EncodableValue(0)},
-        {EncodableValue("height"), EncodableValue(0)},
-    };
-    sources.push_back(EncodableValue(info));
-  }
+    EncodableList sources;
+    for (auto source : sources_) {
+      EncodableMap info;
+      info[EncodableValue("id")] = EncodableValue(source->id().std_string());
+      info[EncodableValue("name")] =
+          EncodableValue(SanitizeUtf8ForFlutter(source->name().std_string()));
+      info[EncodableValue("type")] =
+          EncodableValue(source->type() == kWindow ? "window" : "screen");
+      // TODO "thumbnailSize"
+      info[EncodableValue("thumbnailSize")] = EncodableMap{
+          {EncodableValue("width"), EncodableValue(0)},
+          {EncodableValue("height"), EncodableValue(0)},
+      };
+      sources.push_back(EncodableValue(info));
+    }
 
-  auto map = EncodableMap();
-  map[EncodableValue("sources")] = sources;
-  result->Success(EncodableValue(map));
+    auto map = EncodableMap();
+    map[EncodableValue("sources")] = sources;
+    result->Success(EncodableValue(map));
+  } catch (const std::exception& e) {
+    if (result != nullptr) {
+      result->Error("Internal Error", "Failed to get desktop sources");
+    }
+  } catch (...) {
+    if (result != nullptr) {
+      result->Error("Internal Error", "Failed to get desktop sources");
+    }
+  }
 }
 
 void FlutterScreenCapture::UpdateDesktopSources(
     const EncodableList& types,
     std::unique_ptr<MethodResultProxy> result) {
-  if (!BuildDesktopSourcesList(types, false)) {
-    result->Error("Bad Arguments", "Failed to update desktop sources");
-    return;
+  try {
+    if (!BuildDesktopSourcesList(types, false)) {
+      result->Error("Bad Arguments", "Failed to update desktop sources");
+      return;
+    }
+    auto map = EncodableMap();
+    map[EncodableValue("result")] = true;
+    result->Success(EncodableValue(map));
+  } catch (const std::exception& e) {
+    if (result != nullptr) {
+      result->Error("Internal Error", "Failed to update desktop sources");
+    }
+  } catch (...) {
+    if (result != nullptr) {
+      result->Error("Internal Error", "Failed to update desktop sources");
+    }
   }
-  auto map = EncodableMap();
-  map[EncodableValue("result")] = true;
-  result->Success(EncodableValue(map));
 }
 
 void FlutterScreenCapture::OnMediaSourceAdded(
@@ -158,23 +205,38 @@ void FlutterScreenCapture::GetDesktopSourceThumbnail(
     std::unique_ptr<MethodResultProxy> result) {
   (void)width;
   (void)height;
-  scoped_refptr<MediaSource> source;
-  for (auto src : sources_) {
-    if (src->id().std_string() == source_id) {
-      source = src;
+  try {
+    scoped_refptr<MediaSource> source;
+    for (auto src : sources_) {
+      if (src->id().std_string() == source_id) {
+        source = src;
+      }
+    }
+    if (source.get() == nullptr) {
+      result->Error("Bad Arguments", "Failed to get desktop source thumbnail");
+      return;
+    }
+    source->UpdateThumbnail();
+    result->Success(EncodableValue(source->thumbnail().std_vector()));
+  } catch (const std::exception& e) {
+    if (result != nullptr) {
+      result->Error("Internal Error", "Failed to get desktop source thumbnail");
+    }
+  } catch (...) {
+    if (result != nullptr) {
+      result->Error("Internal Error", "Failed to get desktop source thumbnail");
     }
   }
-  if (source.get() == nullptr) {
-    result->Error("Bad Arguments", "Failed to get desktop source thumbnail");
-    return;
-  }
-  source->UpdateThumbnail();
-  result->Success(EncodableValue(source->thumbnail().std_vector()));
 }
 
 void FlutterScreenCapture::GetDisplayMedia(
     const EncodableMap& constraints,
     std::unique_ptr<MethodResultProxy> result) {
+  try {
+  if (base_ == nullptr || base_->desktop_device_ == nullptr) {
+    result->Error("Bad Arguments", "Desktop capture is unavailable");
+    return;
+  }
   std::string source_id = "0";
   // DesktopType source_type = kScreen;
   double fps = 30.0;
@@ -370,9 +432,30 @@ void FlutterScreenCapture::GetDisplayMedia(
 
   base_->local_streams_[uuid] = stream;
 
-  desktop_capturer->Start(uint32_t(fps));
+  const auto capture_state = desktop_capturer->Start(uint32_t(fps));
+  if (capture_state != RTCDesktopCapturer::CS_RUNNING) {
+    // The capturer refused to start — usually a portal/pipewire error, which
+    // on Wayland is the expected outcome when the session is not consented.
+    // Tear down the track and the stream we just created so nothing leaks,
+    // report the failure instead of a stream that will never produce a frame.
+    desktop_capturer->DeRegisterDesktopCapturerObserver();
+    desktop_capturer->Stop();
+    base_->local_tracks_.erase(track->id().std_string());
+    base_->local_streams_.erase(uuid);
+    result->Error("Bad Arguments", "Desktop capture failed to start");
+    return;
+  }
 
   result->Success(EncodableValue(params));
+  } catch (const std::exception& e) {
+    if (result != nullptr) {
+      result->Error("Internal Error", "Desktop capture failed");
+    }
+  } catch (...) {
+    if (result != nullptr) {
+      result->Error("Internal Error", "Desktop capture failed");
+    }
+  }
 }
 
 }  // namespace flutter_webrtc_plugin
