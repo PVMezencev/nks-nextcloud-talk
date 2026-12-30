@@ -112,6 +112,7 @@ import 'features/push/push_gateway_client.dart';
 import 'features/push/push_registration_coordinator.dart';
 import 'features/push/notification_avatar.dart';
 import 'features/push/windows_notification.dart';
+import 'features/push/linux_notification.dart';
 import 'network/account_http_client.dart';
 import 'network/attachment_transport.dart';
 import 'network/nextcloud_api.dart';

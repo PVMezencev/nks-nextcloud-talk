@@ -346,9 +346,23 @@ Future<void> _ensureAndroidNotificationPermission(
   }
 }
 
+/// Builds the channel to hand the desktop notification service for the current
+/// platform. Windows and macOS share one; Linux renders through its own
+/// `notify-send` shim.
+DesktopNotificationChannel _desktopNotificationChannel({
+  WindowsNotificationActionHandler? onNotificationAction,
+}) {
+  if (Platform.isLinux) {
+    return LinuxNotificationChannel();
+  }
+  return WindowsNotificationChannel(
+    onNotificationAction: onNotificationAction,
+  );
+}
+
 /// Shows Talk messages as desktop notifications while the app runs.
 ///
-/// Windows and macOS both need this, and for the same reason: Nextcloud maps
+/// Windows, macOS and Linux all need this, and for the same reason: Nextcloud maps
 /// only the Android and iOS user agents to `apptype='talk'`, so its push proxy
 /// hands a desktop client nothing as soon as the account has a phone
 /// registered. Client Push keeps the app in sync over its websocket - the gap
@@ -359,7 +373,7 @@ final windowsNotificationServiceProvider =
       // Same gate as `clientPushEnabledProvider`: a widget test on a desktop
       // host would otherwise open a live Drift query and leave its timer
       // pending after the tree is gone.
-      if ((!Platform.isWindows && !Platform.isMacOS) ||
+      if ((!Platform.isWindows && !Platform.isMacOS && !Platform.isLinux) ||
           !ref.watch(clientPushEnabledProvider)) {
         return null;
       }
@@ -391,7 +405,7 @@ final windowsNotificationServiceProvider =
               roomToken,
               senderId,
             ),
-        channel: WindowsNotificationChannel(
+        channel: _desktopNotificationChannel(
           onNotificationAction:
               ({
                 required kind,

@@ -9,13 +9,39 @@ import 'package:talk_protocol/talk_protocol.dart';
 import '../../data/account_repository.dart';
 import '../../data/app_database.dart';
 
+/// The surface the notification service depends on, shared by the Windows/macOS
+/// channel and the Linux one.
+///
+/// [show] is non-fatal by contract: a channel that cannot deliver a toast
+/// quietly returns, so a single failed banner never aborts the rest of a
+/// notification round.
+abstract interface class DesktopNotificationChannel {
+  Future<void> show({
+    required String accountId,
+    required String roomToken,
+    required String title,
+    required String body,
+    int? messageId,
+    Uint8List? avatarPng,
+  });
+
+  /// A signal that the OS raised a notification the user can act on. Only the
+  /// channels with a native side (Windows, macOS) ever raise it.
+  Stream<void> get notificationOpened;
+
+  /// The most recent notification the OS reported as opened, if any.
+  WindowsNotificationOpen? takeNextNotificationOpen();
+
+  Future<void> dispose();
+}
+
 /// Shows a Talk message as a Windows notification.
 ///
 /// Windows has no way for a closed app to be woken by a push — that needs
 /// Microsoft Store packaging — so this only covers the running app. Client
 /// Push already keeps it in sync while it runs; the gap this fills is that
 /// nothing ever told the user.
-final class WindowsNotificationChannel {
+final class WindowsNotificationChannel implements DesktopNotificationChannel {
   WindowsNotificationChannel({
     MethodChannel? channel,
     WindowsNotificationActionHandler? onNotificationAction,
@@ -163,7 +189,7 @@ final class WindowsNotificationOpen {
 final class WindowsNotificationService {
   WindowsNotificationService({
     required AccountRepository accounts,
-    required WindowsNotificationChannel channel,
+    required DesktopNotificationChannel channel,
     required Future<List<Map<String, Object?>>?> Function(
       String accountId,
       Future<void> abortTrigger,
@@ -182,7 +208,7 @@ final class WindowsNotificationService {
   )?
   loadAvatar;
   final AccountRepository _accounts;
-  final WindowsNotificationChannel _channel;
+  final DesktopNotificationChannel _channel;
   final Future<List<Map<String, Object?>>?> Function(
     String accountId,
     Future<void> abortTrigger,
@@ -195,7 +221,7 @@ final class WindowsNotificationService {
   /// and each refresh is a request to the server.
   final Duration listChangeInterval;
 
-  WindowsNotificationChannel get channel => _channel;
+  DesktopNotificationChannel get channel => _channel;
 
   Future<void> follow(String accountId) {
     if (_watched.containsKey(accountId)) return refresh(accountId);
@@ -324,14 +350,20 @@ final class WindowsNotificationService {
           // A photo is optional, including while the server is offline.
         }
         if (!identical(_watched[accountId], account)) return;
-        await _channel.show(
-          avatarPng: avatar,
-          accountId: accountId,
-          roomToken: roomToken,
-          title: title,
-          body: body,
-          messageId: messageId != null && messageId > 0 ? messageId : null,
-        );
+        // A single toast must never take the rest of the round with it —
+        // every notification behind it is still the user's to see.
+        try {
+          await _channel.show(
+            avatarPng: avatar,
+            accountId: accountId,
+            roomToken: roomToken,
+            title: title,
+            body: body,
+            messageId: messageId != null && messageId > 0 ? messageId : null,
+          );
+        } on Object {
+          // Best effort, by design: a failed banner never aborts the round.
+        }
       }
     } on Object {
       // Failed requests never fall back to unread counts. The next sync retries.
