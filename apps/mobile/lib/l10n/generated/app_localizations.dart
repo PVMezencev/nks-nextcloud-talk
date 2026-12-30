@@ -3344,18 +3344,6 @@ abstract class AppLocalizations {
   /// **'Routes through the public UnifiedPush gateway. Use this if the proxy gives trouble.'**
   String get settingsPushTransportWebPushSubtitle;
 
-  /// No description provided for @settingsPushTransportSwitchFailed.
-  ///
-  /// In en, this message translates to:
-  /// **'Could not switch. The previous registration is still in place.'**
-  String get settingsPushTransportSwitchFailed;
-
-  /// No description provided for @settingsPushNotConfigured.
-  ///
-  /// In en, this message translates to:
-  /// **'This build has no push gateway configured, so the native path is off and Web Push is used instead. Re-build with the gateway for the native path.'**
-  String get settingsPushNotConfigured;
-
   /// No description provided for @homeWelcome.
   ///
   /// In en, this message translates to:
@@ -3379,6 +3367,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Recent'**
   String get homeRecentConversations;
+
+  /// No description provided for @settingsPushTransportSwitchFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not switch. The previous registration is still in place.'**
+  String get settingsPushTransportSwitchFailed;
+
+  /// No description provided for @settingsPushNotConfigured.
+  ///
+  /// In en, this message translates to:
+  /// **'This build has no push gateway configured, so the native path is off and Web Push is used instead. Re-build with the gateway for the native path.'**
+  String get settingsPushNotConfigured;
 
   /// No description provided for @settingsDiagnosticsSection.
   ///

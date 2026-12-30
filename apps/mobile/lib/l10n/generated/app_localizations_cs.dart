@@ -1818,10 +1818,6 @@ class AppLocalizationsCs extends AppLocalizations {
       'Vede přes veřejnou bránu UnifiedPush. Použijte, když proxy dělá potíže.';
 
   @override
-  String get settingsPushTransportSwitchFailed =>
-      'Přepnutí se nepovedlo. Platí dál původní registrace.';
-
-  @override
   String get homeWelcome => 'Vítejte zpět';
 
   @override
@@ -1832,6 +1828,10 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get homeRecentConversations => 'Nedávné';
+
+  @override
+  String get settingsPushTransportSwitchFailed =>
+      'Přepnutí se nepovedlo. Platí dál původní registrace.';
 
   @override
   String get settingsPushNotConfigured =>

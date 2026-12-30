@@ -1819,10 +1819,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'Routes through the public UnifiedPush gateway. Use this if the proxy gives trouble.';
 
   @override
-  String get settingsPushTransportSwitchFailed =>
-      'Could not switch. The previous registration is still in place.';
-
-  @override
   String get homeWelcome => 'Welcome back';
 
   @override
@@ -1833,6 +1829,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeRecentConversations => 'Recent';
+
+  @override
+  String get settingsPushTransportSwitchFailed =>
+      'Could not switch. The previous registration is still in place.';
 
   @override
   String get settingsPushNotConfigured =>
