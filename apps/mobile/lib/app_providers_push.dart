@@ -3,7 +3,11 @@ part of 'app_providers.dart';
 final androidPushTransportStoreProvider = Provider<AndroidPushTransportStore>((
   ref,
 ) {
-  return FileAndroidPushTransportStore();
+  return FileAndroidPushTransportStore(
+    defaultTransport: defaultAndroidPushTransport(
+      gatewayConfigured: ref.watch(androidPushGatewayConfiguredProvider),
+    ),
+  );
 });
 
 final androidPushTransportHydrationProvider = FutureProvider(
@@ -32,7 +36,7 @@ final androidPushTransportProvider =
 
 final class AndroidPushTransportController
     extends Notifier<AndroidPushTransport> {
-  var _displayed = androidPushTransportDefault;
+  var _displayed = AndroidPushTransport.proxy;
   var _userSelected = false;
   var _pendingSelections = 0;
   Future<void> _selectionTail = Future<void>.value();

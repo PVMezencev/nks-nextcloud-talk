@@ -630,7 +630,7 @@
   "homeConversationsLabel": "Konverzace",
   "homeRecentConversations": "Nedávné",
   "settingsPushTransportSwitchFailed": "Přepnutí se nepovedlo. Platí dál původní registrace.",
-  "settingsPushNotConfigured": "Toto sestavení není připojeno k push serveru, takže notifikace nepřijdou. Přebuildujte aplikaci s nakonfigurovaným gatewaym nebo vyberte Web Push výše.",
+  "settingsPushNotConfigured": "Toto sestavení nemá nakonfigurovaný push gateway, takže je vypnutý nativní kanál a používá se Web Push. Pro nativní kanál aplikaci přebuildujte s nakonfigurovaným gatewaym.",
   "settingsDiagnosticsSection": "Diagnostika",
   "settingsOpenDiagnostics": "Lokální diagnostika",
   "settingsOpenDiagnosticsSubtitle": "Lokální stav aktivního účtu",

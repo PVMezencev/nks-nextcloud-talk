@@ -1835,7 +1835,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get settingsPushNotConfigured =>
-      'Toto sestavení není připojeno k push serveru, takže notifikace nepřijdou. Přebuildujte aplikaci s nakonfigurovaným gatewaym nebo vyberte Web Push výše.';
+      'Toto sestavení nemá nakonfigurovaný push gateway, takže je vypnutý nativní kanál a používá se Web Push. Pro nativní kanál aplikaci přebuildujte s nakonfigurovaným gatewaym.';
 
   @override
   String get settingsDiagnosticsSection => 'Diagnostika';

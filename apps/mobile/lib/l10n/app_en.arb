@@ -648,7 +648,7 @@
   "homeConversationsLabel": "Conversations",
   "homeRecentConversations": "Recent",
   "settingsPushTransportSwitchFailed": "Could not switch. The previous registration is still in place.",
-  "settingsPushNotConfigured": "This build is not connected to a push server, so notifications will not arrive. Re-build with the gateway configured, or choose Web Push above.",
+  "settingsPushNotConfigured": "This build has no push gateway configured, so the native path is off and Web Push is used instead. Re-build with the gateway for the native path.",
   "settingsDiagnosticsSection": "Diagnostics",
   "settingsOpenDiagnostics": "Local diagnostics",
   "settingsOpenDiagnosticsSubtitle": "Local state of the active account",

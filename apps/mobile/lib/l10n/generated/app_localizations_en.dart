@@ -1836,7 +1836,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsPushNotConfigured =>
-      'This build is not connected to a push server, so notifications will not arrive. Re-build with the gateway configured, or choose Web Push above.';
+      'This build has no push gateway configured, so the native path is off and Web Push is used instead. Re-build with the gateway for the native path.';
 
   @override
   String get settingsDiagnosticsSection => 'Diagnostics';

@@ -18,13 +18,17 @@ import 'package:path_provider/path_provider.dart';
 /// switch in settings.
 enum AndroidPushTransport { proxy, webPush }
 
-/// What an untouched device uses. See [AndroidPushTransport] for why proxy is
-/// the default.
-const _defaultTransport = AndroidPushTransport.proxy;
-
-/// The same value, for the provider that seeds runtime state before storage
-/// hydration completes.
-const androidPushTransportDefault = _defaultTransport;
+/// Which transport an untouched device lands on.
+///
+/// The `proxy` transport is only useful when the build was given a push
+/// gateway at build time: without one the proxy path registers nothing and a
+/// fresh install would sit on a dead transport. In that case the only path
+/// that works is the public Web Push fallback, so the device lands there and
+/// settings say why.
+AndroidPushTransport defaultAndroidPushTransport({
+  required bool gatewayConfigured,
+}) =>
+    gatewayConfigured ? AndroidPushTransport.proxy : AndroidPushTransport.webPush;
 
 /// Persists the chosen [AndroidPushTransport]. Not per-account: one device
 /// registers one way, the same shape as the theme preference.
@@ -38,10 +42,14 @@ abstract interface class AndroidPushTransportStore {
 }
 
 final class FileAndroidPushTransportStore implements AndroidPushTransportStore {
-  FileAndroidPushTransportStore({Directory? directory})
-    : _directory = directory;
+  FileAndroidPushTransportStore({
+    Directory? directory,
+    AndroidPushTransport? defaultTransport,
+  }) : _directory = directory,
+       _default = defaultTransport ?? AndroidPushTransport.proxy;
 
   final Directory? _directory;
+  final AndroidPushTransport _default;
 
   Future<File> _file() async {
     final dir = _directory ?? await getApplicationSupportDirectory();
@@ -53,15 +61,15 @@ final class FileAndroidPushTransportStore implements AndroidPushTransportStore {
     try {
       final file = await _file();
       if (!file.existsSync()) {
-        return _defaultTransport;
+        return _default;
       }
       final raw = (await file.readAsString()).trim();
       return AndroidPushTransport.values.firstWhere(
         (transport) => transport.name == raw,
-        orElse: () => _defaultTransport,
+        orElse: () => _default,
       );
     } on Object {
-      return _defaultTransport;
+      return _default;
     }
   }
 

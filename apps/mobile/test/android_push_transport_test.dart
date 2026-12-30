@@ -25,12 +25,47 @@ final class _RecordingStore implements AndroidPushTransportStore {
 }
 
 void main() {
-  test('an untouched device defaults to the proxy transport', () async {
-    final directory = Directory.systemTemp.createTempSync('push-transport');
-    addTearDown(() => directory.deleteSync(recursive: true));
-    final store = FileAndroidPushTransportStore(directory: directory);
+  test(
+    'an untouched device without a gateway defaults to Web Push',
+    () async {
+      final directory = Directory.systemTemp.createTempSync('push-transport');
+      addTearDown(() => directory.deleteSync(recursive: true));
+      final store = FileAndroidPushTransportStore(
+        directory: directory,
+        defaultTransport: defaultAndroidPushTransport(
+          gatewayConfigured: false,
+        ),
+      );
 
-    expect(await store.read(), AndroidPushTransport.proxy);
+      expect(await store.read(), AndroidPushTransport.webPush);
+    },
+  );
+
+  test(
+    'an untouched device with a gateway still defaults to the proxy transport',
+    () async {
+      final directory = Directory.systemTemp.createTempSync('push-transport');
+      addTearDown(() => directory.deleteSync(recursive: true));
+      final store = FileAndroidPushTransportStore(
+        directory: directory,
+        defaultTransport: defaultAndroidPushTransport(
+          gatewayConfigured: true,
+        ),
+      );
+
+      expect(await store.read(), AndroidPushTransport.proxy);
+    },
+  );
+
+  test('the default is proxy only when the build is gateway-configured', () {
+    expect(
+      defaultAndroidPushTransport(gatewayConfigured: true),
+      AndroidPushTransport.proxy,
+    );
+    expect(
+      defaultAndroidPushTransport(gatewayConfigured: false),
+      AndroidPushTransport.webPush,
+    );
   });
 
   test('a stored choice survives a restart', () async {
@@ -46,18 +81,26 @@ void main() {
     );
   });
 
-  test('a corrupt preference file falls back to the proxy transport', () async {
-    final directory = Directory.systemTemp.createTempSync('push-transport');
-    addTearDown(() => directory.deleteSync(recursive: true));
-    File(
-      '${directory.path}/android_push_transport.txt',
-    ).writeAsStringSync('carrier-pigeon');
+  test(
+    'a corrupt preference file falls back to the configured default',
+    () async {
+      final directory = Directory.systemTemp.createTempSync('push-transport');
+      addTearDown(() => directory.deleteSync(recursive: true));
+      File(
+        '${directory.path}/android_push_transport.txt',
+      ).writeAsStringSync('carrier-pigeon');
 
-    expect(
-      await FileAndroidPushTransportStore(directory: directory).read(),
-      AndroidPushTransport.proxy,
-    );
-  });
+      expect(
+        await FileAndroidPushTransportStore(
+          directory: directory,
+          defaultTransport: defaultAndroidPushTransport(
+            gatewayConfigured: false,
+          ),
+        ).read(),
+        AndroidPushTransport.webPush,
+      );
+    },
+  );
 
   test(
     'switching revokes the old transport before storing the new one',

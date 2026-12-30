@@ -172,9 +172,15 @@ final class SettingsScreen extends ConsumerWidget {
                           label: strings.settingsPushTransportProxy,
                           subtitle: strings.settingsPushTransportProxySubtitle,
                           transport: AndroidPushTransport.proxy,
-                          enabled: !ref.watch(
-                            androidPushTransportSwitchingProvider,
-                          ),
+                          // Without a gateway at build time the proxy path
+                          // would only register nothing - it is offered as
+                          // unavailable rather than a no-op choice.
+                          enabled: ref.watch(
+                                androidPushGatewayConfiguredProvider,
+                              ) &&
+                              !ref.watch(
+                                androidPushTransportSwitchingProvider,
+                              ),
                         ),
                         _PushTransportTile(
                           tileKey: const Key('push-transport-web-push'),
@@ -193,8 +199,6 @@ final class SettingsScreen extends ConsumerWidget {
                     const LinearProgressIndicator(
                       key: Key('push-transport-switch-progress'),
                     ),
-                  if (!ref.watch(androidPushGatewayConfiguredProvider))
-                    const _PushGatewayNotice(),
                   ListTile(
                     key: const Key('settings-notification-permission'),
                     leading: const Icon(Icons.notifications_outlined),
@@ -232,6 +236,8 @@ final class SettingsScreen extends ConsumerWidget {
                       ),
                     },
                   ),
+                  if (!ref.watch(androidPushGatewayConfiguredProvider))
+                    const _PushGatewayNotice(),
                 ],
                 if (desktopAutostart != null &&
                     desktopAutostart.supported != false) ...[
