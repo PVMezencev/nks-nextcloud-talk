@@ -644,6 +644,7 @@
   "settingsPushTransportWebPush": "Web Push (fallback)",
   "settingsPushTransportWebPushSubtitle": "Routes through the public UnifiedPush gateway. Use this if the proxy gives trouble.",
   "settingsPushTransportSwitchFailed": "Could not switch. The previous registration is still in place.",
+  "settingsPushNotConfigured": "This build is not connected to a push server, so notifications will not arrive. Re-build with the gateway configured, or choose Web Push above.",
   "settingsDiagnosticsSection": "Diagnostics",
   "settingsOpenDiagnostics": "Local diagnostics",
   "settingsOpenDiagnosticsSubtitle": "Local state of the active account",

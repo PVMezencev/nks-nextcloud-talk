@@ -1822,6 +1822,10 @@ class AppLocalizationsCs extends AppLocalizations {
       'Přepnutí se nepovedlo. Platí dál původní registrace.';
 
   @override
+  String get settingsPushNotConfigured =>
+      'Toto sestavení není připojeno k push serveru, takže notifikace nepřijdou. Přebuildujte aplikaci s nakonfigurovaným gatewaym nebo vyberte Web Push výše.';
+
+  @override
   String get settingsDiagnosticsSection => 'Diagnostika';
 
   @override

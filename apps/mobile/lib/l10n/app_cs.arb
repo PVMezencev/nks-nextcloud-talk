@@ -626,6 +626,7 @@
   "settingsPushTransportWebPush": "Web Push (záložní)",
   "settingsPushTransportWebPushSubtitle": "Vede přes veřejnou bránu UnifiedPush. Použijte, když proxy dělá potíže.",
   "settingsPushTransportSwitchFailed": "Přepnutí se nepovedlo. Platí dál původní registrace.",
+  "settingsPushNotConfigured": "Toto sestavení není připojeno k push serveru, takže notifikace nepřijdou. Přebuildujte aplikaci s nakonfigurovaným gatewaym nebo vyberte Web Push výše.",
   "settingsDiagnosticsSection": "Diagnostika",
   "settingsOpenDiagnostics": "Lokální diagnostika",
   "settingsOpenDiagnosticsSubtitle": "Lokální stav aktivního účtu",

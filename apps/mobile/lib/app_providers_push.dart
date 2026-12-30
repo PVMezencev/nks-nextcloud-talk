@@ -652,6 +652,18 @@ final applePushCoordinatorProvider = Provider<ApplePushCoordinator?>((ref) {
 /// of pointing every device at a host that does not exist.
 const _pushGatewayOrigin = String.fromEnvironment('PUSH_GATEWAY_ORIGIN');
 
+/// Whether this build has the Android push gateway configured — i.e. the
+/// `PUSH_GATEWAY_ORIGIN` dart-define is set — so that the proxy transport has
+/// something to register with.
+///
+/// Empty means the build registers for push nowhere: the proxy transport
+/// below stays un-started and the settings screen says so explicitly, instead
+/// of leaving a user to discover the silence. The Web Push path is unaffected
+/// — it does not need the gateway.
+final androidPushGatewayConfiguredProvider = Provider<bool>(
+  (_) => _pushGatewayOrigin.isNotEmpty,
+);
+
 /// Registers this device for Nextcloud push v2 and the `nks-talk-notify`
 /// APNs proxy — see that project's README for the wire contract each effect
 /// executes. `null` outside Apple platforms: there is no APNs token or

@@ -3350,6 +3350,12 @@ abstract class AppLocalizations {
   /// **'Could not switch. The previous registration is still in place.'**
   String get settingsPushTransportSwitchFailed;
 
+  /// No description provided for @settingsPushNotConfigured.
+  ///
+  /// In en, this message translates to:
+  /// **'This build is not connected to a push server, so notifications will not arrive. Re-build with the gateway configured, or choose Web Push above.'**
+  String get settingsPushNotConfigured;
+
   /// No description provided for @settingsDiagnosticsSection.
   ///
   /// In en, this message translates to:

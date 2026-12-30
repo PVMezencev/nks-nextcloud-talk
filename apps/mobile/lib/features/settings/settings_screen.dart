@@ -193,6 +193,8 @@ final class SettingsScreen extends ConsumerWidget {
                     const LinearProgressIndicator(
                       key: Key('push-transport-switch-progress'),
                     ),
+                  if (!ref.watch(androidPushGatewayConfiguredProvider))
+                    const _PushGatewayNotice(),
                   ListTile(
                     key: const Key('settings-notification-permission'),
                     leading: const Icon(Icons.notifications_outlined),
@@ -660,6 +662,45 @@ final class _ThemeModeTile extends StatelessWidget {
       key: tileKey,
       title: Text(label),
       value: mode,
+    );
+  }
+}
+
+/// States that this build cannot register with the push gateway at all, so
+/// notifications will not arrive until the app is re-built with the gateway
+/// configured. Warns instead of failing silently.
+final class _PushGatewayNotice extends StatelessWidget {
+  const _PushGatewayNotice();
+
+  @override
+  Widget build(BuildContext context) {
+    final strings = AppLocalizations.of(context);
+    final scheme = Theme.of(context).colorScheme;
+    return Container(
+      key: const Key('push-gateway-notice'),
+      margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+      decoration: BoxDecoration(
+        color: scheme.tertiaryContainer,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(
+            Icons.info_outline_rounded,
+            color: scheme.onTertiaryContainer,
+            size: 20,
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              strings.settingsPushNotConfigured,
+              style: TextStyle(color: scheme.onTertiaryContainer),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

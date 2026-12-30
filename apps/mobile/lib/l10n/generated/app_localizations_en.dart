@@ -1823,6 +1823,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'Could not switch. The previous registration is still in place.';
 
   @override
+  String get settingsPushNotConfigured =>
+      'This build is not connected to a push server, so notifications will not arrive. Re-build with the gateway configured, or choose Web Push above.';
+
+  @override
   String get settingsDiagnosticsSection => 'Diagnostics';
 
   @override
