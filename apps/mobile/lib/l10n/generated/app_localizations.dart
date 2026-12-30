@@ -3356,6 +3356,30 @@ abstract class AppLocalizations {
   /// **'This build is not connected to a push server, so notifications will not arrive. Re-build with the gateway configured, or choose Web Push above.'**
   String get settingsPushNotConfigured;
 
+  /// No description provided for @homeWelcome.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome back'**
+  String get homeWelcome;
+
+  /// No description provided for @homeUnreadLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Unread'**
+  String get homeUnreadLabel;
+
+  /// No description provided for @homeConversationsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Conversations'**
+  String get homeConversationsLabel;
+
+  /// No description provided for @homeRecentConversations.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent'**
+  String get homeRecentConversations;
+
   /// No description provided for @settingsDiagnosticsSection.
   ///
   /// In en, this message translates to:

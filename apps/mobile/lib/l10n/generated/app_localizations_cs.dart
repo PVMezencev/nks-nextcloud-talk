@@ -1822,6 +1822,18 @@ class AppLocalizationsCs extends AppLocalizations {
       'Přepnutí se nepovedlo. Platí dál původní registrace.';
 
   @override
+  String get homeWelcome => 'Vítejte zpět';
+
+  @override
+  String get homeUnreadLabel => 'Nepřečtené';
+
+  @override
+  String get homeConversationsLabel => 'Konverzace';
+
+  @override
+  String get homeRecentConversations => 'Nedávné';
+
+  @override
   String get settingsPushNotConfigured =>
       'Toto sestavení není připojeno k push serveru, takže notifikace nepřijdou. Přebuildujte aplikaci s nakonfigurovaným gatewaym nebo vyberte Web Push výše.';
 

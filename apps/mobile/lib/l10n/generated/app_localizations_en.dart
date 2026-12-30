@@ -1823,6 +1823,18 @@ class AppLocalizationsEn extends AppLocalizations {
       'Could not switch. The previous registration is still in place.';
 
   @override
+  String get homeWelcome => 'Welcome back';
+
+  @override
+  String get homeUnreadLabel => 'Unread';
+
+  @override
+  String get homeConversationsLabel => 'Conversations';
+
+  @override
+  String get homeRecentConversations => 'Recent';
+
+  @override
   String get settingsPushNotConfigured =>
       'This build is not connected to a push server, so notifications will not arrive. Re-build with the gateway configured, or choose Web Push above.';
 

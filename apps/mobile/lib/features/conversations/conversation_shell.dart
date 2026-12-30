@@ -33,6 +33,7 @@ import '../search/message_search_screen.dart';
 import '../search/message_search_service.dart';
 import '../search/message_search_thread_screen.dart';
 import '../settings/settings_screen.dart';
+import 'home_screen.dart';
 import '../settings/update_check_tile.dart';
 import 'conversation_avatar_widget.dart';
 import 'conversation_list_actions.dart';

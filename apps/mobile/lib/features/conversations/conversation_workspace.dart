@@ -657,7 +657,21 @@ final class _ExpandedShell extends StatelessWidget {
         Expanded(
           key: const Key('conversation-detail-pane'),
           child: selectedConversation == null
-              ? const _SelectConversationPlaceholder()
+              ? HomeScreen(
+                  account: account,
+                  conversations: conversations,
+                  onSelectConversation: onSelectConversation,
+                  onNewConversation: () => _openNewConversation(
+                    context,
+                    account.id,
+                    onRefresh,
+                    onCreated: onOpenCreatedConversation,
+                  ),
+                  onOpenSettings: () => _openSettings(context),
+                  onOpenSearch: _hasUnifiedSearch(account)
+                      ? () => openMessageSearch(context, account.id)
+                      : null,
+                )
               : DesktopAttachmentDrop(
                   child: PresenceChatRoomPane(
                     account: account,
@@ -774,47 +788,6 @@ final class _SyncNotice extends StatelessWidget {
                   ?action,
                 ],
               ),
-      ),
-    );
-  }
-}
-
-final class _SelectConversationPlaceholder extends StatelessWidget {
-  const _SelectConversationPlaceholder();
-
-  @override
-  Widget build(BuildContext context) {
-    final strings = AppLocalizations.of(context);
-    final scheme = Theme.of(context).colorScheme;
-    // Scrollable so it can be taller than the window without overflowing: at
-    // 200 % text on a 480 px tall window the icon and the two lines needed
-    // 148 px more than the pane had. It still centres whenever it fits.
-    return Center(
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.all(32),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 420),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Icon(Icons.chat_outlined, size: 58, color: scheme.primary),
-              const SizedBox(height: 18),
-              Text(
-                strings.selectConversation,
-                textAlign: TextAlign.center,
-                style: Theme.of(context).textTheme.headlineSmall,
-              ),
-              const SizedBox(height: 8),
-              Text(
-                strings.selectConversationBody,
-                textAlign: TextAlign.center,
-                style: Theme.of(
-                  context,
-                ).textTheme.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
-              ),
-            ],
-          ),
-        ),
       ),
     );
   }
